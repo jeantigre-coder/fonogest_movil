@@ -1,0 +1,16 @@
+{
+  "name": "FonoGest Móvil",
+  "short_name": "FonoGest",
+  "description": "Captura de anamnesis sin conexión para FonoGest IA",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#EEF3FA",
+  "theme_color": "#0B1F55",
+  "icons": [
+    { "src": "iconos/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "iconos/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

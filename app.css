@@ -1,0 +1,147 @@
+/* FonoGest Móvil · estilos. Paleta de FonoGest escritorio (web/tema.css): marino, azul, turquesa y morado; tarjetas. Táctil: controles de 48 px. */
+:root {
+  --fondo: #EEF3FA; --superficie: #FFFFFF; --tinta: #0F1E4A; --tenue: #55617D; --linea: #D7E1EE; --linea-suave: #E7EDF5;
+  --acento: #1A5FC4; --acento-fondo: #1A5FC4; --acento-hover: #154EA3; --acento-suave: #E4EEFC; --turquesa: #0A7FA3; --morado: #6D4AC9;
+  --barra: #0B1F55; --barra-tinta: #E4EBFF; --marca-acento: #67E8F9;
+  --ok: #1F7A4D; --ok-suave: #E3F4EA; --peligro: #B3261E; --peligro-suave: #FBE9E7; --alerta: #8A5A00; --alerta-suave: #FFF4D6;
+  --sombra: 0 1px 2px rgba(15, 30, 74, .05), 0 10px 28px -12px rgba(15, 30, 74, .2);
+  --radio: 12px; --radio-panel: 18px;
+  --fuente: -apple-system, "SF Pro Text", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #0A0A0A; --superficie: #151517; --tinta: #ECECEE; --tenue: #A1A1AA; --linea: #2A2A2E; --linea-suave: #202023;
+    --acento: #7FB2FF; --acento-fondo: #2563C9; --acento-hover: #1F55B0; --acento-suave: #1B2230; --turquesa: #4FC3E0; --morado: #B39DFF;
+    --ok: #6FD3A0; --ok-suave: #16291F; --peligro: #E66A5F; --peligro-suave: #3A1F22; --alerta: #F2C25B; --alerta-suave: #2E2511;
+    --sombra: 0 1px 2px rgba(0, 0, 0, .5), 0 10px 24px -12px rgba(0, 0, 0, .8);
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--fondo); color: var(--tinta); font: 16px/1.5 var(--fuente); -webkit-tap-highlight-color: transparent; }
+.app { max-width: 1100px; margin: 0 auto; padding: max(12px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) calc(32px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
+.cargando { color: var(--tenue); }
+h1 { font-size: 1.6rem; line-height: 1.2; margin: 16px 0 8px; outline: none; }
+h2 { font-size: 1.15rem; margin: 0 0 12px; outline: none; }
+.intro, .subtitulo { color: var(--tenue); margin: 0 0 16px; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.barra { display: flex; align-items: center; gap: 10px; padding: 10px 14px; margin: 0 -4px; border-radius: var(--radio-panel); background: var(--barra); color: var(--barra-tinta); }
+.marca { display: flex; align-items: center; gap: 8px; margin-right: auto; min-width: 0; font-weight: 600; font-size: 1rem; white-space: nowrap; }
+.barra { flex-wrap: nowrap; }
+.barra .boton.texto { padding: 0 6px; }
+.marca img { border-radius: 9px; }
+.marca b { color: var(--marca-acento); font-weight: 700; }
+.barra .boton.texto { color: var(--barra-tinta); }
+
+.tarjeta { background: var(--superficie); border: 1px solid var(--linea); border-radius: var(--radio-panel); box-shadow: var(--sombra); padding: 18px; margin: 0 0 16px; }
+form.tarjeta { display: grid; gap: 14px; }
+label { display: grid; gap: 6px; font-weight: 600; font-size: .95rem; }
+fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+legend { font-weight: 600; font-size: .95rem; padding: 0 0 6px; }
+input[type=text], input[type=url], input[type=email], input[type=password], input[type=tel], input[type=date], input:not([type]), select, textarea {
+  width: 100%; min-height: 48px; padding: 10px 12px; border: 1px solid var(--linea); border-radius: var(--radio); background: var(--superficie); color: var(--tinta);
+  font: inherit; font-weight: 400; font-size: 16px;   /* 16 px: iOS no hace zoom al enfocar */
+}
+textarea { resize: vertical; line-height: 1.45; }
+input:focus, select:focus, textarea:focus { outline: 0; border-color: var(--acento); box-shadow: 0 0 0 3px var(--acento-suave); }
+
+.boton { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 18px; border: 1px solid var(--acento-fondo); border-radius: var(--radio);
+  background: var(--acento-fondo); color: #fff; font: inherit; font-weight: 600; cursor: pointer; touch-action: manipulation; }
+.boton:active { background: var(--acento-hover); }
+.boton:disabled { opacity: .5; cursor: default; }
+.boton.secundario { background: var(--superficie); color: var(--acento); border-color: var(--acento); }
+.boton.texto { background: transparent; border-color: transparent; color: var(--acento); padding: 0 10px; }
+.boton.peligro { color: var(--peligro); }
+.boton.chico { min-height: 40px; font-size: .9rem; padding: 0 12px; }
+.boton.grande { width: 100%; min-height: 56px; font-size: 1.05rem; }
+.boton:focus-visible, .opcion:focus-within { outline: 3px solid var(--acento); outline-offset: 2px; }
+.icono-boton { min-width: 44px; min-height: 44px; border: 0; background: transparent; color: var(--peligro); font-size: 1.4rem; cursor: pointer; }
+
+.error { color: var(--peligro); font-weight: 600; margin: 0; }
+.error[hidden], .aviso-campo[hidden] { display: none; }
+.aviso-campo { margin: -6px 0 0; color: var(--alerta); font-size: .9rem; }
+.nota { padding: 12px 14px; border-radius: var(--radio); background: var(--acento-suave); margin: 0 0 16px; }
+.nota.alerta { background: var(--alerta-suave); color: var(--alerta); font-weight: 600; }
+.ayuda { color: var(--tenue); font-size: .92rem; margin: 0 0 12px; }
+.tenue { color: var(--tenue); font-size: .9rem; }
+.vacio { color: var(--tenue); margin: 0; }
+
+.pastilla { display: inline-flex; align-items: center; min-height: 28px; padding: 0 10px; border-radius: 999px; font-size: .82rem; font-weight: 600; background: var(--linea-suave); color: var(--tenue); white-space: nowrap; }
+.barra .pastilla { background: rgba(255, 255, 255, .12); color: var(--barra-tinta); }
+.pastilla.ok { background: var(--ok-suave); color: var(--ok); }
+.pastilla.mal { background: var(--peligro-suave); color: var(--peligro); }
+.barra .pastilla.ok { background: rgba(111, 211, 160, .2); color: #B8F2D3; }
+.barra .pastilla.apagado { background: rgba(242, 194, 91, .22); color: #FFE3A3; }
+
+.estado-sync { color: var(--tenue); margin: 4px 0 12px; font-weight: 600; }
+.acciones { display: grid; gap: 10px; margin: 0 0 16px; }
+.columnas { display: grid; gap: 0; }
+.lista-registros { list-style: none; margin: 0; padding: 0; }
+.lista-registros li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 0; border-top: 1px solid var(--linea-suave); }
+.lista-registros li:first-child { border-top: 0; }
+.lista-registros li > div:first-child { display: grid; gap: 2px; min-width: 0; }
+.botones-fila { display: flex; gap: 6px; }
+.pie { display: flex; justify-content: center; gap: 8px; margin-top: 8px; }
+
+.opciones { display: flex; flex-wrap: wrap; gap: 8px; }
+.opcion { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 8px 14px; border: 1px solid var(--linea); border-radius: var(--radio); background: var(--superficie); font-weight: 500; cursor: pointer; }
+.opcion input { width: 20px; height: 20px; margin: 0; accent-color: var(--acento); }
+.opcion:has(input:checked) { border-color: var(--acento); background: var(--acento-suave); }
+.lista-formularios { display: grid; gap: 8px; }
+.opcion.formulario span { display: grid; }
+.opcion.formulario small { color: var(--tenue); font-weight: 400; }
+.formulario-paciente .ancho { grid-column: 1 / -1; }
+
+.progreso { display: grid; gap: 4px; margin: 0 0 12px; color: var(--tenue); font-size: .9rem; }
+progress { width: 100%; height: 8px; accent-color: var(--turquesa); }
+.formulario-cuerpo { display: grid; gap: 12px; }
+.indice-lista { display: none; }
+.seccion { background: var(--superficie); border: 1px solid var(--linea); border-radius: var(--radio-panel); box-shadow: var(--sombra); padding: 18px; }
+.seccion h2 { color: var(--morado); }
+.pregunta { display: grid; gap: 10px; padding: 14px 0; border-top: 1px solid var(--linea-suave); }
+.seccion h2 + .pregunta, .seccion .ayuda + .pregunta { border-top: 0; }
+.pregunta-texto { margin: 0; font-weight: 600; }
+.parte { display: grid; gap: 6px; font-weight: 400; }
+.parte-etiqueta { font-size: .88rem; font-weight: 600; color: var(--tenue); }
+.parte.numero { grid-template-columns: 1fr 1fr; }
+.parte.numero .parte-etiqueta { grid-column: 1 / -1; }
+.lista { display: grid; gap: 8px; }
+.item { display: grid; gap: 4px; font-weight: 500; }
+.tabla-desliza { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.tabla { border-collapse: collapse; min-width: 100%; }
+.tabla th { text-align: left; font-size: .85rem; color: var(--tenue); padding: 4px 6px; white-space: nowrap; }
+.tabla td { padding: 3px; }
+.tabla td input { min-width: 120px; }
+.pasos { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 14px 0; }
+.guardado { color: var(--tenue); font-size: .88rem; text-align: center; }
+dl { margin: 0; }
+.leida { padding: 8px 0; border-top: 1px solid var(--linea-suave); }
+.leida:first-child { border-top: 0; }
+dt { font-weight: 600; font-size: .92rem; }
+dd { margin: 2px 0 0; white-space: pre-wrap; }
+
+.aviso { position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom)); transform: translateX(-50%); max-width: min(92vw, 520px); padding: 12px 18px;
+  border-radius: var(--radio); background: var(--barra); color: #fff; box-shadow: var(--sombra); font-weight: 600; z-index: 10; }
+.aviso[hidden] { display: none; }
+
+/* Tablet: dos columnas */
+@media (min-width: 768px) {
+  .acciones { grid-template-columns: 1fr 1fr; }
+  .columnas { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .formulario-paciente { grid-template-columns: 1fr 1fr; }
+  .formulario-paciente .aviso-campo { grid-column: 1 / -1; }
+}
+@media (min-width: 900px) {
+  .formulario-cuerpo { grid-template-columns: 280px minmax(0, 1fr); align-items: start; }
+  .indice { position: sticky; top: 12px; max-height: calc(100vh - 24px); overflow: auto; }
+  .indice select { display: none; }
+  .indice-lista { display: grid; gap: 4px; list-style: none; margin: 0; padding: 0; }
+  .indice-lista button { display: flex; justify-content: space-between; gap: 8px; width: 100%; min-height: 44px; padding: 8px 12px; border: 1px solid transparent; border-radius: var(--radio);
+    background: transparent; color: var(--tinta); font: inherit; font-size: .92rem; text-align: left; cursor: pointer; }
+  .indice-lista button[aria-current] { background: var(--acento-suave); border-color: var(--acento); font-weight: 600; }
+  .indice-lista .cuenta { color: var(--tenue); font-size: .82rem; }
+}
+@media (prefers-reduced-motion: no-preference) { .boton, .opcion { transition: background-color .15s, border-color .15s; } }

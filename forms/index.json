@@ -1,0 +1,53 @@
+{
+ "formato": 1,
+ "formularios": [
+  {
+   "form_id": "GPI",
+   "form_version": 1,
+   "kind": "anamnesis",
+   "titulo": "Anamnesis · Primera infancia (0 a 5 años)",
+   "grupo": "Anamnesis por edad",
+   "edades": {
+    "desde": 0,
+    "hasta": 5
+   },
+   "preguntas": 157
+  },
+  {
+   "form_id": "GNA",
+   "form_version": 1,
+   "kind": "anamnesis",
+   "titulo": "Anamnesis · Niñez y adolescencia (6 a 18 años)",
+   "grupo": "Anamnesis por edad",
+   "edades": {
+    "desde": 6,
+    "hasta": 18
+   },
+   "preguntas": 220
+  },
+  {
+   "form_id": "GAD",
+   "form_version": 1,
+   "kind": "anamnesis",
+   "titulo": "Anamnesis · Juventud y adultez (19 a 59 años)",
+   "grupo": "Anamnesis por edad",
+   "edades": {
+    "desde": 19,
+    "hasta": 59
+   },
+   "preguntas": 138
+  },
+  {
+   "form_id": "GAM",
+   "form_version": 1,
+   "kind": "anamnesis",
+   "titulo": "Anamnesis · Vejez (60 años o más)",
+   "grupo": "Anamnesis por edad",
+   "edades": {
+    "desde": 60,
+    "hasta": null
+   },
+   "preguntas": 176
+  }
+ ]
+}

@@ -1,0 +1,3201 @@
+{
+ "formato": 1,
+ "form_id": "GAM",
+ "form_version": 1,
+ "kind": "anamnesis",
+ "titulo": "Anamnesis · Vejez (60 años o más)",
+ "documento": "Anamnesis fonoaudiológica integral 60 años en adelante (Universidad de Cuenca)",
+ "edades": {
+  "desde": 60,
+  "hasta": null
+ },
+ "secciones": [
+  {
+   "id": "GAM-01",
+   "titulo": "Datos de la aplicación",
+   "preguntas": [
+    {
+     "id": "GAM-01-01",
+     "texto": "Institución / centro",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-01-02",
+     "texto": "Servicio / unidad (pacientes hospitalizados)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-01-03",
+     "texto": "N.º historia clínica / expediente",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-01-04",
+     "texto": "Evaluador(a)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-01-05",
+     "texto": "Tutor(a) / supervisor(a)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-01-06",
+     "texto": "Consentimiento informado",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Firmado por el paciente",
+        "Firmado por representante legal o cuidador"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAM-02",
+   "titulo": "Datos de identificación y contacto",
+   "ayuda": "Nombre, fecha de nacimiento y sexo se toman de la ficha del paciente.",
+   "preguntas": [
+    {
+     "id": "GAM-02-01",
+     "texto": "Cédula / documento",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-02-02",
+     "texto": "Estado civil",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-02-03",
+     "texto": "Nivel de escolaridad",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-02-04",
+     "texto": "Ocupación actual",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-02-05",
+     "texto": "Lateralidad",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Diestra",
+        "Zurda",
+        "Ambidiestra"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-02-06",
+     "texto": "Lengua materna / otras",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-02-07",
+     "texto": "Teléfono",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-02-08",
+     "texto": "Dirección / sector",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-02-09",
+     "texto": "Convive con",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-02-10",
+     "texto": "Cuidador(a) principal",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-02-11",
+     "texto": "Teléfono del cuidador",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-02-12",
+     "texto": "Residencia",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Domicilio",
+        "Centro gerontológico",
+        "Hospital"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-02-13",
+     "texto": "Cobertura de salud",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Seguro privado",
+        "Atención médica pública"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-02-14",
+     "texto": "Remitido por",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAM-03",
+   "titulo": "Motivo de consulta, síntomas actuales y duración",
+   "preguntas": [
+    {
+     "id": "GAM-motivo",
+     "texto": "Síntoma principal (literal: las palabras del paciente / informante)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Área",
+       "opciones": [
+        "Audición/vestibular",
+        "Habla",
+        "Lenguaje",
+        "Voz",
+        "Deglución"
+       ]
+      },
+      {
+       "clave": "r03",
+       "tipo": "text",
+       "etiqueta": "Inicio (fecha/edad)"
+      },
+      {
+       "clave": "r04",
+       "tipo": "text",
+       "etiqueta": "Duración"
+      },
+      {
+       "clave": "r05",
+       "tipo": "radio",
+       "etiqueta": "Curso",
+       "opciones": [
+        "Estable",
+        "Progresivo",
+        "Fluctuante",
+        "Mejora"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-03-02",
+     "texto": "Forma de inicio",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Congénito / desde el nacimiento",
+        "Progresivo",
+        "Súbito",
+        "Tras evento identificable (enfermedad, cirugía, trauma)"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GAM-03-03",
+     "texto": "Evaluaciones / tratamientos previos",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Resultado de esos tratamientos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAM-04",
+   "titulo": "Antecedentes médicos y geriátricos",
+   "preguntas": [
+    {
+     "id": "GAM-04-01",
+     "texto": "HTA, diabetes, cardiopatía, EPOC, insuficiencia renal",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál? Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-04-02",
+     "texto": "ACV (fecha, tipo, secuelas)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál? Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-04-03",
+     "texto": "Enfermedad de Parkinson u otro parkinsonismo (año, estadio)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál? Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-04-04",
+     "texto": "Enfermedades neurodegenerativas (demencia, parkinson, alzheimer, ELA)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál? Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-04-05",
+     "texto": "Cáncer de cabeza y cuello o cirugías cervicales",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál? Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-04-06",
+     "texto": "Neumonías u hospitalizaciones en el último año, especifique",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál? Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-04-07",
+     "texto": "Caídas en el último año",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál? Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-04-08",
+     "texto": "Ánimo bajo, aislamiento o pérdida reciente de un ser querido",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál? Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-04-09",
+     "texto": "Polifarmacia (≥ 5 fármacos) — incluir sedantes, anticolinérgicos, diuréticos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál? Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-04-10",
+     "texto": "Otras cirugías u antecedentes médicos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál? Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-04-11",
+     "texto": "Antecedentes visuales, usa lentes",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál? Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-04-12",
+     "texto": "Utiliza prótesis dentales",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál? Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-04-13",
+     "texto": "Realiza las actividades de manera autónoma o requiere ayuda",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál? Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-04-14",
+     "texto": "Medicamentos actuales",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "tabla",
+       "columnas": [
+        "Medicamento",
+        "Dosis",
+        "Función"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAM-05",
+   "titulo": "Antecedentes familiares, educativos y sociales",
+   "preguntas": [
+    {
+     "id": "GAM-05-01",
+     "texto": "Lee / escribe",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "Con dificultad",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-05-02",
+     "texto": "Historia laboral (lugar, años, cargo desempeñado, accidentes laborales)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-05-03",
+     "texto": "Exposición a ruido laboral (años)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-05-04",
+     "texto": "Red de apoyo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Familiar",
+        "Comunitaria",
+        "Institucional",
+        "Escasa"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-05-05",
+     "texto": "Participación social actual (grupos, iglesia, club)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-05-06",
+     "texto": "Familiares con hipoacusia o demencia",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAM-06",
+   "titulo": "Tamizaje por áreas",
+   "ayuda": "Orientación para el estudiante: lea cada pregunta tal como está escrita. Un «Sí» no es un diagnóstico: solo indica que ese módulo se debe explorar con más detalle. Si el informante duda, marque «Sí» y anote la duda.",
+   "preguntas": [
+    {
+     "id": "GAM-06-01",
+     "texto": "A. Audición - vestibular · ¿Siente que oye menos o le piden que suba el volumen de la TV / radio?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-02",
+     "texto": "A. Audición - vestibular · ¿Le cuesta entender en grupos, reuniones familiares o por teléfono?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-03",
+     "texto": "A. Audición - vestibular · ¿Tiene zumbidos, mareos o secreción del oído?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-04",
+     "texto": "A. Audición - vestibular · ¿Usa audífonos o implante coclear (o tiene y no los usa)?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-05",
+     "texto": "A. Audición - vestibular · Siente mareos, inestabilidad al caminar, levantarse o girar la cabeza",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-06",
+     "texto": "A. Audición - vestibular · Tiene síntomas neurovegetativos como vómito, cefalea, náusea",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-07",
+     "texto": "B. Habla · ¿Le dicen que habla bajo, arrastrado o que no le entienden?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-08",
+     "texto": "B. Habla · ¿Ha cambiado su forma de hablar tras un ACV, con Parkinson o con la prótesis dental, etc.? Especifique",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-09",
+     "texto": "C. Lenguaje · ¿Olvida palabras con frecuencia, repite preguntas o pierde el hilo de la conversación?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-10",
+     "texto": "C. Lenguaje · ¿Le cuesta entender lo que le dicen o leer?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-11",
+     "texto": "C. Lenguaje · ¿Estos cambios aparecieron de forma súbita o están empeorando?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-12",
+     "texto": "C. Lenguaje · Su forma de comunicarse ha cambiado posterior a un evento médico (ACV, caída, golpes, tumores) o algún antecedente en particular",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-13",
+     "texto": "D. Voz · ¿Su voz es más débil, temblorosa o ronca que antes?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-14",
+     "texto": "D. Voz · ¿Le cuesta que le oigan en conversaciones o en ambientes con ruido?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-15",
+     "texto": "D. Voz · Se cansa o se fatiga al hablar",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-16",
+     "texto": "D. Voz · Su voz ha cambiado tras una cirugía, tumor, tratamiento médico o intubación, enfermedades neurodegenerativas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-17",
+     "texto": "E. Deglución / motricidad oral · ¿Tose, se atora o tiene voz húmeda al comer o beber?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-18",
+     "texto": "E. Deglución / motricidad oral · ¿Tarda mucho en comer, deja restos o evita alimentos?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-19",
+     "texto": "E. Deglución / motricidad oral · ¿Ha perdido peso o ha tenido neumonías / fiebre sin causa?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-20",
+     "texto": "E. Deglución / motricidad oral · ¿Le cuesta tragar pastillas?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-21",
+     "texto": "E. Deglución / motricidad oral · ¿Ha modificado los alimentos que ingiere? (licúa, usa espesantes)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-06-22",
+     "texto": "E. Deglución / motricidad oral · Las dificultades se han presentado posterior a un ACV, enfermedades neurodegenerativas, cirugías, etc.",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAM-07",
+   "titulo": "Módulo A. Audición y vestibular",
+   "ayuda": "La pérdida auditiva es un factor de riesgo modificable de deterioro cognitivo (OMS, ICOPE). Hable de frente, con buena luz, sin gritar, en ambiente silencioso. Si tiene audífonos y no los usa, pregunte por qué. HIEE-S: más de 8 puntos sugiere valoración audiológica.",
+   "preguntas": [
+    {
+     "id": "GAM-07-01",
+     "texto": "Estado del módulo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Completado",
+        "No aplica (tamizaje negativo)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-02",
+     "texto": "Cuestionario HIEE-S · ¿Se siente avergonzado al conocer gente nueva por su audición? (E)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí (4)",
+        "A veces (2)",
+        "No (0)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-03",
+     "texto": "Cuestionario HIEE-S · ¿Se siente frustrado al hablar con familiares por su audición? (E)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí (4)",
+        "A veces (2)",
+        "No (0)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-04",
+     "texto": "Cuestionario HIEE-S · ¿Le cuesta oír cuando alguien habla en voz baja? (S)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí (4)",
+        "A veces (2)",
+        "No (0)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-05",
+     "texto": "Cuestionario HIEE-S · ¿Se siente limitado por su audición? (E)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí (4)",
+        "A veces (2)",
+        "No (0)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-06",
+     "texto": "Cuestionario HIEE-S · ¿Tiene dificultad al visitar amigos, parientes o vecinos? (S)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí (4)",
+        "A veces (2)",
+        "No (0)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-07",
+     "texto": "Cuestionario HIEE-S · ¿Asiste menos a servicios religiosos por su audición? (S)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí (4)",
+        "A veces (2)",
+        "No (0)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-08",
+     "texto": "Cuestionario HIEE-S · ¿Discute con familiares por su audición? (E)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí (4)",
+        "A veces (2)",
+        "No (0)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-09",
+     "texto": "Cuestionario HIEE-S · ¿Tiene dificultad para oír TV o radio? (S)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí (4)",
+        "A veces (2)",
+        "No (0)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-10",
+     "texto": "Cuestionario HIEE-S · ¿Su audición limita su vida personal o social? (E)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí (4)",
+        "A veces (2)",
+        "No (0)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-11",
+     "texto": "Cuestionario HIEE-S · ¿Tiene dificultad en un restaurante con familiares o amigos? (S)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí (4)",
+        "A veces (2)",
+        "No (0)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-hiee-total",
+     "texto": "Cuestionario HIEE-S · Total (de 40)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "number",
+       "etiqueta": "Puntos"
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-13",
+     "texto": "Vestibular · ¿Ha sentido que todo gira a su alrededor?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-14",
+     "texto": "Vestibular · ¿El mareo aparece al mover la cabeza o cambiar de posición?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-15",
+     "texto": "Vestibular · ¿Ha presentado náuseas o vómitos durante los episodios?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-16",
+     "texto": "Vestibular · ¿Ha presentado pérdida de audición asociada al mareo?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-17",
+     "texto": "Vestibular · ¿Ha presentado zumbidos (tinnitus) en los oídos?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-18",
+     "texto": "Vestibular · ¿Ha sentido presión o sensación de oído tapado?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-19",
+     "texto": "Vestibular · ¿Ha presentado dificultad para mantener el equilibrio?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-20",
+     "texto": "Vestibular · ¿Ha tenido caídas o tropiezos relacionados con el mareo o desequilibrio?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-21",
+     "texto": "Vestibular · ¿Siente inestabilidad al caminar?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-22",
+     "texto": "Dispositivos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "tabla",
+       "columnas": [
+        "Dispositivo",
+        "Oído",
+        "Año de adaptación",
+        "Horas/día",
+        "Dificultades (manejo, sonido, costo)"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Audífono, implante coclear / osteointegrado / tallo cerebral, amplificador personal / TV"
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-23",
+     "texto": "Puede colocar, limpiar y cambiar pilas de la ayuda auditiva",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-24",
+     "texto": "Acúfeno que afecta el sueño o el ánimo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-25",
+     "texto": "Mareo o inestabilidad con caídas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-07-26",
+     "texto": "No oye timbre, teléfono o alarmas (riesgo de seguridad)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAM-08",
+   "titulo": "Módulo B. Habla",
+   "ayuda": "Fundamentación: ASHA Practice Portal: Dysarthria in Adults; Darley et al. (1969); Duffy (2020); CIE-11 MA80.2, 8A00.0 Enfermedad de Parkinson.",
+   "preguntas": [
+    {
+     "id": "GAM-08-01",
+     "texto": "¿Ha notado cambios en su forma de hablar en los últimos años?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-08-02",
+     "texto": "¿Tiene dificultad para pronunciar algunas palabras o sonidos?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-08-03",
+     "texto": "¿Las personas le piden que repita lo que dice?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-08-04",
+     "texto": "¿Siente que su habla es menos clara que antes?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-08-05",
+     "texto": "¿Ha notado que habla más lento o más rápido que anteriormente?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-08-06",
+     "texto": "¿Ha presentado dificultad para encontrar o decir algunas palabras?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-08-07",
+     "texto": "¿Ha notado cambios en la fluidez de su habla, como repeticiones, bloqueos o pausas?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-08-08",
+     "texto": "¿Ha presentado dificultad para coordinar los movimientos de labios, lengua o mandíbula al hablar?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-08-09",
+     "texto": "¿Ha notado cambios en su voz al hablar?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-08-10",
+     "texto": "¿Ha tenido dificultad para hacerse entender en conversaciones?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-08-11",
+     "texto": "¿Ha presentado algún accidente cerebrovascular, traumatismo craneoencefálico o enfermedad neurológica?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "A veces",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-08-12",
+     "texto": "Síntomas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Habla baja / monótona",
+        "Rápida o en ráfagas",
+        "Arrastrada",
+        "Nasal",
+        "Repeticiones",
+        "Dificultad para iniciar",
+        "Sialorrea",
+        "Temblor mandibular"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAM-09",
+   "titulo": "Módulo C. Lenguaje y comunicación",
+   "preguntas": [
+    {
+     "id": "GAM-09-01",
+     "texto": "Estado del módulo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Completado",
+        "No aplica (tamizaje negativo)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-09-02",
+     "texto": "Inicio",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Súbito",
+        "Progresivo lento",
+        "Escalonado",
+        "Fluctuante en horas / días (sospecha delirium)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-09-03",
+     "texto": "Olvida palabras o usa rodeos (circunloquios)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-09-04",
+     "texto": "No comprende conversaciones o instrucciones",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-09-05",
+     "texto": "Repite preguntas o historias",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-09-06",
+     "texto": "Pierde el tema o su discurso es poco informativo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-09-07",
+     "texto": "Dificultad para leer, escribir, manejar dinero, medicamentos o teléfono",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-09-08",
+     "texto": "El lenguaje empeoró antes que la memoria",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-09-09",
+     "texto": "Cambios de conducta, apatía o desinhibición",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-09-10",
+     "texto": "Usa estrategias (agenda, notas, calendario)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-09-11",
+     "texto": "Dificultad para recordar palabras, nombres, etc.",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAM-10",
+   "titulo": "Módulo D. Voz",
+   "preguntas": [
+    {
+     "id": "GAM-10-01",
+     "texto": "Estado del módulo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Completado",
+        "No aplica (tamizaje negativo)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-10-02",
+     "texto": "Síntomas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Voz débil",
+        "Soplada",
+        "Temblorosa",
+        "Ronca",
+        "Fatiga vocal",
+        "Cambio de tono",
+        "No le oyen",
+        "Tos al comer"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-10-03",
+     "texto": "Tabaquismo actual o pasado",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-10-04",
+     "texto": "Conversa poco durante el día",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-10-05",
+     "texto": "Temblor de voz (temblor esencial / Parkinson)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-10-06",
+     "texto": "Uso de inhaladores, corticoides o fármacos que resecan la mucosa",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-10-07",
+     "texto": "Laringoscopia previa",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-10-08",
+     "texto": "Demanda de uso vocal (tiempo de uso de la voz)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-10-09",
+     "texto": "Autopercepción de la voz",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Excelente",
+        "Buena",
+        "Regular",
+        "Mala"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAM-11",
+   "titulo": "Módulo E. Deglución - motricidad oral",
+   "preguntas": [
+    {
+     "id": "GAM-11-01",
+     "texto": "Estado del módulo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Completado",
+        "No aplica (tamizaje negativo)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-02",
+     "texto": "Dieta actual",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-03",
+     "texto": "Quién prepara y da la comida",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-04",
+     "texto": "Duración de las comidas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "text"
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-05",
+     "texto": "Líquidos al día (vasos)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "number"
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-06",
+     "texto": "Tos o atoro al comer o beber",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-07",
+     "texto": "Voz húmeda tras tragar",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-08",
+     "texto": "Restos de comida en la boca",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-09",
+     "texto": "Se cansa o tarda mucho en comer",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-10",
+     "texto": "Pérdida de apetito o de peso",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-11",
+     "texto": "Fiebre o infecciones respiratorias recientes",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-12",
+     "texto": "Dificultad para tragar pastillas (las tritura)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-13",
+     "texto": "Escape de saliva, líquidos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-14",
+     "texto": "Tiene dolor al masticar o movimientos limitados para abrir la boca (ATM)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-15",
+     "texto": "Higiene oral",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Describa"
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-16",
+     "texto": "Cuidado de las piezas dentales (dentadura)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-17",
+     "texto": "Postura al comer",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sentado 90°",
+        "En cama",
+        "Requiere apoyo"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-18",
+     "texto": "Autonomía",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Independiente",
+        "Supervisión",
+        "Ayuda parcial",
+        "Dependiente"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAM-11-19",
+     "texto": "Directivas anticipadas / cuidados paliativos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "No",
+        "Sí (alimentación de confort)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAM-12",
+   "titulo": "Impacto funcional en las actividades de la vida diaria (CIF)",
+   "ayuda": "Pregunte por el desempeño en la vida diaria. En personas con dependencia, valore también la participación en decisiones sobre su propia atención (d177) y el apoyo que recibe del cuidador (e340).",
+   "preguntas": [
+    {
+     "id": "GAM-cif-d310",
+     "texto": "Comprender mensajes hablados (d310)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAM-cif-d330",
+     "texto": "Hablar (d330)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAM-cif-d350",
+     "texto": "Conversación (d350)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAM-cif-d360",
+     "texto": "Uso del teléfono (d360)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAM-cif-d177",
+     "texto": "Tomar decisiones (d177)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAM-cif-d570",
+     "texto": "Cuidado de la propia salud (medicación, citas) (d570)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAM-cif-d550",
+     "texto": "Comer / beber (d550 / d560)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAM-cif-d760",
+     "texto": "Relaciones familiares (d760)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAM-cif-d910",
+     "texto": "Vida comunitaria (d910)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAM-cif-d930",
+     "texto": "Religión y espiritualidad (d930)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAM-12-11",
+     "texto": "Factores ambientales · Familia / cuidadores (e310, e340)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-12-12",
+     "texto": "Factores ambientales · Productos y tecnología (e125, e1150)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-12-13",
+     "texto": "Factores ambientales · Servicios de salud / educación (e580, e585)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-12-14",
+     "texto": "Factores ambientales · Actitudes del entorno (e410–e460)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    },
+    {
+     "id": "GAM-12-15",
+     "texto": "Factores ambientales · Ambiente físico / ruido (e250)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAM-13",
+   "titulo": "Señales de alerta clínicas de este grupo etario",
+   "ayuda": "(U) = urgente.",
+   "preguntas": [
+    {
+     "id": "GAM-13-01",
+     "texto": "Audición: Hipoacusia súbita (U); asimétrica o acúfeno pulsátil",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "ORL"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GAM-13-02",
+     "texto": "Audición: Vértigo con caídas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Geriatría",
+        "ORL",
+        "Fisioterapia"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GAM-13-03",
+     "texto": "Habla / lenguaje: Inicio súbito de alteración del habla o del lenguaje (sospecha ACV) (U)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Emergencias / neurología"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GAM-13-04",
+     "texto": "Lenguaje: Confusión aguda o fluctuante (sospecha delirium) (U)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Médico tratante",
+        "Neuropsicología",
+        "Psiquiatría"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GAM-13-05",
+     "texto": "Lenguaje: Deterioro rápido en semanas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Neurología"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GAM-13-06",
+     "texto": "Voz: Disfonía > 4 semanas en fumador o exfumador; disfonía con disfagia o pérdida de peso",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "ORL preferente"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GAM-13-07",
+     "texto": "Deglución: Signos de aspiración con desaturación; neumonía reciente",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Médico tratante",
+        "Neumólogo"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GAM-13-08",
+     "texto": "Deglución: Deshidratación o pérdida de peso > 5 % en 1 mes",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Nutrición / geriatría"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GAM-13-09",
+     "texto": "General: Indicios de maltrato, abandono o negligencia",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Trabajo social / ruta institucional"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAM-14",
+   "titulo": "Síntesis y plan de evaluación",
+   "ayuda": "Conecta la anamnesis con la evaluación y con el informe: solo las áreas marcadas se evalúan y se reportan.",
+   "preguntas": [
+    {
+     "id": "GAM-plan-audicion",
+     "texto": "Audición / vestibular",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GAM-plan-habla",
+     "texto": "Habla",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GAM-plan-lenguaje",
+     "texto": "Lenguaje",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GAM-plan-voz",
+     "texto": "Voz",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GAM-plan-deglucion",
+     "texto": "Deglución / motricidad oral",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GAM-derivacion",
+     "texto": "Derivación previa a la evaluación",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "No requiere",
+        "Médico / ORL",
+        "Audiología",
+        "Neurología / pediatría",
+        "Urgencias (señal de alerta)"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GAM-impresion",
+     "texto": "Impresión inicial del entrevistador (conducta comunicativa observada, colaboración, fiabilidad del informante)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAM-15",
+   "titulo": "Firmas",
+   "ayuda": "El tutor de la universidad firmará únicamente en caso de que haya estado presente al momento de llenar la ficha.",
+   "preguntas": [
+    {
+     "id": "GAM-15-01",
+     "texto": "Evaluador(a)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Nombre y fecha"
+      }
+     ]
+    },
+    {
+     "id": "GAM-15-02",
+     "texto": "Tutor(a) / supervisor(a)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Nombre y fecha"
+      }
+     ]
+    },
+    {
+     "id": "GAM-15-03",
+     "texto": "Paciente / representante",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Nombre y C.I."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

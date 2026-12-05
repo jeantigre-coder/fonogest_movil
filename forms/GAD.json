@@ -1,0 +1,2590 @@
+{
+ "formato": 1,
+ "form_id": "GAD",
+ "form_version": 1,
+ "kind": "anamnesis",
+ "titulo": "Anamnesis · Juventud y adultez (19 a 59 años)",
+ "documento": "Anamnesis fonoaudiológica integral 19 a 59 años (Universidad de Cuenca)",
+ "edades": {
+  "desde": 19,
+  "hasta": 59
+ },
+ "secciones": [
+  {
+   "id": "GAD-01",
+   "titulo": "Datos de la aplicación",
+   "preguntas": [
+    {
+     "id": "GAD-01-01",
+     "texto": "Institución / centro",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-01-02",
+     "texto": "Servicio / unidad",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-01-03",
+     "texto": "N.º historia clínica / expediente",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-01-04",
+     "texto": "Evaluador(a)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-01-05",
+     "texto": "Tutor(a) / supervisor(a)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-01-06",
+     "texto": "Consentimiento informado",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Firmado por el paciente",
+        "Firmado por representante legal"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAD-02",
+   "titulo": "Datos de identificación y contacto",
+   "ayuda": "Nombre, fecha de nacimiento y sexo se toman de la ficha del paciente.",
+   "preguntas": [
+    {
+     "id": "GAD-02-01",
+     "texto": "Cédula / documento",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-02-02",
+     "texto": "Estado civil",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-02-03",
+     "texto": "Nivel de instrucción",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-02-04",
+     "texto": "Ocupación / profesión",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-02-05",
+     "texto": "Lugar de trabajo / estudio",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-02-06",
+     "texto": "Lateralidad",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Diestra",
+        "Zurda",
+        "Ambidiestra"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-02-07",
+     "texto": "Teléfono",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-02-08",
+     "texto": "Correo",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-02-09",
+     "texto": "Dirección / sector",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-02-10",
+     "texto": "Representante / apoyo (si aplica)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-02-11",
+     "texto": "Remitido por",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAD-03",
+   "titulo": "Motivo de consulta, síntomas actuales y duración",
+   "preguntas": [
+    {
+     "id": "GAD-motivo",
+     "texto": "Síntoma principal (literal: las palabras del paciente / informante)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Área",
+       "opciones": [
+        "Audición",
+        "Habla",
+        "Lenguaje",
+        "Voz",
+        "Deglución"
+       ]
+      },
+      {
+       "clave": "r03",
+       "tipo": "text",
+       "etiqueta": "Inicio (fecha/edad)"
+      },
+      {
+       "clave": "r04",
+       "tipo": "text",
+       "etiqueta": "Duración"
+      },
+      {
+       "clave": "r05",
+       "tipo": "radio",
+       "etiqueta": "Evolución",
+       "opciones": [
+        "Estable",
+        "Progresivo",
+        "Fluctuante",
+        "Mejora"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-03-02",
+     "texto": "Forma de inicio",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Congénito / desde el nacimiento",
+        "Progresivo",
+        "Súbito",
+        "Tras evento identificable (enfermedad, cirugía, trauma)"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GAD-03-03",
+     "texto": "Evaluaciones / tratamientos previos",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Resultado de esos tratamientos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAD-04",
+   "titulo": "Antecedentes médicos y quirúrgicos",
+   "preguntas": [
+    {
+     "id": "GAD-04-01",
+     "texto": "Enfermedades crónicas: HTA, diabetes, tiroides, autoinmunes, VIH",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-04-02",
+     "texto": "Enfermedad neurológica: ACV, TCE, epilepsia, esclerosis múltiple, Parkinson de inicio temprano, ELA, miastenia, tumor",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-04-03",
+     "texto": "Enfermedades respiratorias (asma, EPOC) o reflujo gastroesofágico / faringolaríngeo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-04-04",
+     "texto": "Cirugía de cabeza, cuello, tiroides o tórax; intubación prolongada; traqueostomía",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-04-05",
+     "texto": "Cáncer de cabeza y cuello (radioterapia / quimioterapia)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-04-06",
+     "texto": "Tratamientos ototóxicos (cisplatino, aminoglucósidos, diuréticos de asa)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-04-07",
+     "texto": "Salud mental en tratamiento (ansiedad, depresión, otros)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-04-08",
+     "texto": "Otras / describa",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-04-09",
+     "texto": "Medicación actual (nombre y dosis)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-04-10",
+     "texto": "Alergias",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAD-05",
+   "titulo": "Antecedentes familiares y del desarrollo",
+   "preguntas": [
+    {
+     "id": "GAD-05-01",
+     "texto": "Familiares que padecen hipoacusia",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-05-02",
+     "texto": "Tartamudez, trastornos del lenguaje o de lectura en la familia",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-05-03",
+     "texto": "Recibió terapia de lenguaje, habla o audición en la infancia",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAD-06",
+   "titulo": "Educación, trabajo y estilo de vida",
+   "preguntas": [
+    {
+     "id": "GAD-06-01",
+     "texto": "Estudios / trabajo actual",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "number",
+       "etiqueta": "Horas/día"
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "opciones": [
+        "Estudiante",
+        "Empleado",
+        "Independiente",
+        "Desempleado",
+        "Incapacidad temporal"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-06-02",
+     "texto": "Demanda comunicativa del trabajo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Baja",
+        "Media",
+        "Alta (docencia, call center, ventas, locución, canto, liderazgo)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-06-03",
+     "texto": "Exposición laboral/riesgo auditivo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Ruido",
+        "Químicos / solventes",
+        "Polvo",
+        "Aire acondicionado / seco",
+        "Auriculares > 1 h/día a volumen alto",
+        "Conciertos / discotecas",
+        "Motos",
+        "Armas de fuego / pirotecnia"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "yesno",
+       "etiqueta": "Protección",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-06-04",
+     "texto": "Tabaco / vapeo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Nunca",
+        "Exfumador",
+        "Actual"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "lista",
+       "etiqueta": "Registro",
+       "opciones": [
+        "Años (exfumador)",
+        "Cigarrillos/día",
+        "Paquetes-año"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-06-05",
+     "texto": "Alcohol / otras sustancias",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "No",
+        "Ocasional",
+        "Frecuente"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-06-06",
+     "texto": "Hidratación / cafeína",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "lista",
+       "etiqueta": "Registro",
+       "opciones": [
+        "Agua (vasos/día)",
+        "Café / energizantes"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-06-07",
+     "texto": "Sueño y estrés",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "number",
+       "etiqueta": "Sueño (horas)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Estrés",
+       "opciones": [
+        "Bajo",
+        "Medio",
+        "Alto"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAD-07",
+   "titulo": "Tamizaje por áreas",
+   "ayuda": "Lea cada pregunta tal como está escrita. Un «Sí» no es un diagnóstico: solo indica que ese módulo se debe explorar con más detalle. Si el informante duda, marque «Sí» y anote la duda.",
+   "preguntas": [
+    {
+     "id": "GAD-07-01",
+     "texto": "A. Audición · ¿Nota que oye menos o que le cuesta entender en grupos o con ruido?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-07-02",
+     "texto": "A. Audición · ¿Tiene zumbidos, pitidos, oído tapado o molestia a sonidos?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-07-03",
+     "texto": "A. Audición · ¿Ha tenido pérdida de audición brusca, vértigo o secreción del oído?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-07-04",
+     "texto": "A. Audición · ¿Trabaja con ruido o usa auriculares a volumen alto por mucho tiempo?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-07-05",
+     "texto": "A. Audición · ¿Usa audífonos o implante coclear?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-07-06",
+     "texto": "B. Habla · ¿Le dicen que no le entienden o que habla «arrastrado», rápido o nasal?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-07-07",
+     "texto": "B. Habla · ¿Tartamudea, se bloquea o evita hablar en ciertas situaciones?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-07-08",
+     "texto": "B. Habla · ¿Ha cambiado su forma de hablar tras una enfermedad, cirugía o accidente?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-07-09",
+     "texto": "C. Lenguaje · ¿Le cuesta encontrar palabras, construir frases o entender lo que le dicen?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-07-10",
+     "texto": "C. Lenguaje · ¿Ha cambiado su lectura, escritura o su capacidad para seguir conversaciones?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-07-11",
+     "texto": "C. Lenguaje · ¿Ha tenido un ACV, traumatismo craneal o tumor cerebral?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-07-12",
+     "texto": "D. Voz · ¿Tiene ronquera, voz cansada o pérdida de voz por más de 2 semanas?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-07-13",
+     "texto": "D. Voz · ¿Su trabajo o estudio exige usar mucho la voz?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-07-14",
+     "texto": "D. Voz · ¿Desea modificar su voz o comunicación?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-07-15",
+     "texto": "E. Deglución · ¿Tose, se atora o tiene voz húmeda al comer o beber?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-07-16",
+     "texto": "E. Deglución · ¿Siente que la comida se queda atascada o le duele tragar?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-07-17",
+     "texto": "E. Deglución · ¿Ha perdido peso sin proponérselo o evita ciertas comidas?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-07-18",
+     "texto": "E. Deglución · ¿Tiene traqueostomía, sonda, cáncer de cabeza y cuello o enfermedad neurológica?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAD-08",
+   "titulo": "Módulo A. Audición, rehabilitación auditiva y enfoque auditivo-verbal",
+   "ayuda": "Realice otoscopia antes de cualquier prueba. La hipoacusia súbita (≥ 30 dB en 3 frecuencias consecutivas, instaurada en < 72 h) es una urgencia: derive a ORL el mismo día. Si hay acúfeno, cuantifique su impacto con el THI.",
+   "preguntas": [
+    {
+     "id": "GAD-08-01",
+     "texto": "Estado del módulo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Completado",
+        "No aplica (tamizaje negativo)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-08-02",
+     "texto": "Inicio",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Súbito",
+        "Progresivo",
+        "Desde la infancia"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Fecha/hora (si fue súbito)"
+      },
+      {
+       "clave": "r03",
+       "tipo": "checkbox",
+       "etiqueta": "Oído",
+       "opciones": [
+        "OD",
+        "OI",
+        "Bilateral"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-08-03",
+     "texto": "Acúfeno",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Localización",
+       "opciones": [
+        "OD",
+        "OI",
+        "Cefálico"
+       ]
+      },
+      {
+       "clave": "r03",
+       "tipo": "checkbox",
+       "etiqueta": "Tipo",
+       "opciones": [
+        "Pitido",
+        "Zumbido",
+        "Pulsátil"
+       ]
+      },
+      {
+       "clave": "r04",
+       "tipo": "number",
+       "etiqueta": "Intensidad (0–10)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-08-04",
+     "texto": "Vértigo / inestabilidad",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Duración",
+       "opciones": [
+        "Segundos",
+        "Minutos-horas",
+        "Días"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Desencadenante"
+      }
+     ]
+    },
+    {
+     "id": "GAD-08-05",
+     "texto": "Plenitud / otalgia / otorrea / otros",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-08-06",
+     "texto": "Dificultad para entender conversaciones en ambientes ruidosos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-08-07",
+     "texto": "Dificultad para escuchar teléfono o videollamadas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-08-08",
+     "texto": "Exposición laboral a ruido (años, dB si se conoce, uso de protección)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-08-09",
+     "texto": "Evaluaciones audiológicas previas (adjuntar)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-08-10",
+     "texto": "Dispositivos para mejorar la audición",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "tabla",
+       "columnas": [
+        "Dispositivo",
+        "Oído",
+        "Fecha de adaptación / activación",
+        "Horas/día",
+        "Satisfacción / problemas"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Audífono, implante coclear, implante de conducción ósea, accesorios (streaming, micrófono remoto / otro)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-08-11",
+     "texto": "Metas auditivas del paciente",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Conversación en grupo",
+        "Teléfono",
+        "Trabajo / estudio",
+        "Música",
+        "Seguridad (alarmas)",
+        "Otra"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Otra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAD-09",
+   "titulo": "Módulo B. Habla (motora, estructural y fluidez)",
+   "ayuda": "Distinga disartria, apraxia del habla y alteraciones estructurales. Un cambio del habla de inicio súbito en las últimas horas es un posible ACV: active la emergencia.",
+   "preguntas": [
+    {
+     "id": "GAD-09-01",
+     "texto": "Estado del módulo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Completado",
+        "No aplica (tamizaje negativo)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-09-02",
+     "texto": "Síntomas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Habla arrastrada",
+        "Lenta",
+        "Rápida / atropellada",
+        "Voz nasal",
+        "Dificultad para iniciar",
+        "Errores variables",
+        "Bloqueos / repeticiones",
+        "Fatiga al hablar",
+        "Babeo"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-09-03",
+     "texto": "Debilidad facial, lingual o dificultad para tragar",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-09-04",
+     "texto": "Temblor en voz, lengua o mandíbula",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-09-05",
+     "texto": "Tartamudez desde la infancia",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-09-06",
+     "texto": "Tartamudez de inicio adulto (tras lesión neurológica, fármacos o estrés)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-09-07",
+     "texto": "Evita hablar en público, por teléfono o en entrevistas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-09-08",
+     "texto": "Cirugía o prótesis que afecte las estructuras articuladoras",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAD-10",
+   "titulo": "Módulo C. Lenguaje y comunicación cognitiva",
+   "ayuda": "Si el paciente tiene afasia, use preguntas cerradas (sí/no), apoyos escritos y gestos, y confirme las respuestas con un familiar. Registre el perfil lingüístico previo.",
+   "preguntas": [
+    {
+     "id": "GAD-10-01",
+     "texto": "Estado del módulo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Completado",
+        "No aplica (tamizaje negativo)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-10-02",
+     "texto": "Evento / causa",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "ACV",
+        "TCE",
+        "Tumor",
+        "Infección",
+        "Progresivo sin causa",
+        "Del desarrollo"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (fecha, tipo, Glasgow inicial)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-10-03",
+     "texto": "Tiempo desde el evento",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "text"
+      }
+     ]
+    },
+    {
+     "id": "GAD-10-04",
+     "texto": "Hábitos previos de lectura, escritura y tecnología",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Frecuentes",
+        "Ocasionales",
+        "Escasos"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-10-05",
+     "texto": "Nivel de alfabetización",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Completo",
+        "Funcional",
+        "Limitado"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-10-06",
+     "texto": "Dificultad para encontrar palabras (anomia) o dice palabras equivocadas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-10-07",
+     "texto": "Dificultad para comprender conversaciones o instrucciones",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-10-08",
+     "texto": "Dificultad para leer, escribir, usar el celular o manejar dinero",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-10-09",
+     "texto": "Dificultad para organizar el discurso, mantener el tema o inferir",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-10-10",
+     "texto": "Problemas de atención, memoria o funciones ejecutivas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-10-11",
+     "texto": "Es consciente de sus dificultades",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-10-12",
+     "texto": "Ánimo bajo o frustración (tamizar depresión post-ACV)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAD-11",
+   "titulo": "Módulo D. Voz",
+   "ayuda": "Aplique el VHI-30 o VHI-10 antes de la evaluación perceptual. Ante disfonía > 4 semanas (o antes si fuma, tiene antecedente de radioterapia, cirugía cervical reciente o hemoptisis), gestione laringoscopia.",
+   "preguntas": [
+    {
+     "id": "GAD-11-01",
+     "texto": "Estado del módulo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Completado",
+        "No aplica (tamizaje negativo)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-11-02",
+     "texto": "Síntomas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Ronquera",
+        "Voz soplada",
+        "Voz tensa",
+        "Fatiga vocal",
+        "Pérdida de agudos",
+        "Quiebres",
+        "Temblor",
+        "Dolor al hablar",
+        "Cuerpo extraño",
+        "Carraspeo",
+        "Reflujo"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-11-03",
+     "texto": "Horas de uso vocal profesional/día",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "number"
+      }
+     ]
+    },
+    {
+     "id": "GAD-11-04",
+     "texto": "N.º de oyentes / llamadas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "number"
+      }
+     ]
+    },
+    {
+     "id": "GAD-11-05",
+     "texto": "Ruido de fondo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Bajo",
+        "Moderado",
+        "Alto"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-11-06",
+     "texto": "Amplificación",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-11-07",
+     "texto": "Canto (estilo, formación)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-11-08",
+     "texto": "Días de ausencia laboral por la voz (último año)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "number"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAD-12",
+   "titulo": "Módulo E. Deglución",
+   "preguntas": [
+    {
+     "id": "GAD-12-01",
+     "texto": "Estado del módulo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Completado",
+        "No aplica (tamizaje negativo)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GAD-12-02",
+     "texto": "Dieta actual",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-12-03",
+     "texto": "Vía de alimentación",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-12-04",
+     "texto": "Peso actual / habitual",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-12-05",
+     "texto": "Pérdida de peso (kg / meses)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GAD-12-06",
+     "texto": "Tos o atoro al comer/beber",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-12-07",
+     "texto": "Voz húmeda después de tragar",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-12-08",
+     "texto": "Sensación de alimento atascado (garganta / pecho)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-12-09",
+     "texto": "Regurgitación nasal u oral",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-12-10",
+     "texto": "Dolor al tragar",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-12-11",
+     "texto": "Degluciones múltiples por bocado",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-12-12",
+     "texto": "Babeo o dificultad con la saliva",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-12-13",
+     "texto": "Neumonías o fiebre sin causa clara",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-12-14",
+     "texto": "Dificultad con pastillas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-12-15",
+     "texto": "Xerostomía / mucositis (post-radioterapia)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-12-16",
+     "texto": "Alteración del tono / postura",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAD-13",
+   "titulo": "Impacto funcional en las actividades de la vida diaria (CIF)",
+   "ayuda": "Pregunte por el desempeño en la vida diaria (qué hace realmente, en su entorno habitual).",
+   "preguntas": [
+    {
+     "id": "GAD-cif-d310",
+     "texto": "Comprender mensajes hablados (d310)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAD-cif-d330",
+     "texto": "Hablar (d330)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAD-cif-d350",
+     "texto": "Conversación (d350)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAD-cif-d360",
+     "texto": "Uso de teléfono / videollamada (d360)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAD-cif-d166",
+     "texto": "Leer / escribir (d166 / d170)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAD-cif-d720",
+     "texto": "Relaciones interpersonales complejas (d720)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAD-cif-d830",
+     "texto": "Educación superior (d830)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAD-cif-d845",
+     "texto": "Conseguir / mantener un trabajo remunerado (d845 / d850)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAD-cif-d550",
+     "texto": "Comer / beber (d550 / d560)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAD-cif-d910",
+     "texto": "Vida comunitaria / ocio (d910 / d920)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GAD-13-11",
+     "texto": "Factores ambientales · Familia / cuidadores (e310, e340)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-13-12",
+     "texto": "Factores ambientales · Productos y tecnología (e125, e1150)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-13-13",
+     "texto": "Factores ambientales · Servicios de salud / educación (e580, e585)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-13-14",
+     "texto": "Factores ambientales · Actitudes del entorno (e410–e460)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    },
+    {
+     "id": "GAD-13-15",
+     "texto": "Factores ambientales · Ambiente físico / ruido (e250)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAD-14",
+   "titulo": "Síntesis y plan de evaluación",
+   "ayuda": "Conecta la anamnesis con la evaluación y con el informe: solo las áreas marcadas se evalúan y se reportan.",
+   "preguntas": [
+    {
+     "id": "GAD-plan-audicion",
+     "texto": "Audición",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GAD-plan-habla",
+     "texto": "Habla",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GAD-plan-lenguaje",
+     "texto": "Lenguaje",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GAD-plan-voz",
+     "texto": "Voz",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GAD-plan-deglucion",
+     "texto": "Deglución",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GAD-derivacion",
+     "texto": "Derivación previa a la evaluación",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "No requiere",
+        "Médico / ORL",
+        "Audiología",
+        "Neurología / pediatría",
+        "Urgencias (señal de alerta)"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GAD-impresion",
+     "texto": "Impresión inicial del entrevistador (conducta comunicativa observada, colaboración, fiabilidad del informante)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GAD-15",
+   "titulo": "Firmas",
+   "ayuda": "El tutor de la universidad firmará únicamente en caso de estar presente al momento de llenar la ficha.",
+   "preguntas": [
+    {
+     "id": "GAD-15-01",
+     "texto": "Evaluador(a)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Nombre y fecha"
+      }
+     ]
+    },
+    {
+     "id": "GAD-15-02",
+     "texto": "Tutor(a) / supervisor(a)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Nombre y fecha"
+      }
+     ]
+    },
+    {
+     "id": "GAD-15-03",
+     "texto": "Paciente / representante",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Nombre y C.I."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

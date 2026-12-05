@@ -1,0 +1,3100 @@
+{
+ "formato": 1,
+ "form_id": "GPI",
+ "form_version": 1,
+ "kind": "anamnesis",
+ "titulo": "Anamnesis · Primera infancia (0 a 5 años)",
+ "documento": "Anamnesis fonoaudiológica – Primera infancia (Universidad de Cuenca)",
+ "edades": {
+  "desde": 0,
+  "hasta": 5
+ },
+ "secciones": [
+  {
+   "id": "GPI-01",
+   "titulo": "Datos de identificación",
+   "ayuda": "Nombre, fecha de nacimiento y sexo se toman de la ficha del paciente.",
+   "preguntas": [
+    {
+     "id": "GPI-01-01",
+     "texto": "Cédula",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-01-02",
+     "texto": "Edad corregida (si corresponde)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "text"
+      }
+     ]
+    },
+    {
+     "id": "GPI-01-03",
+     "texto": "Lugar de nacimiento",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-01-04",
+     "texto": "Representante legal · Parentesco",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-01-05",
+     "texto": "Cuidador/a principal",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-01-06",
+     "texto": "Informante",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-01-07",
+     "texto": "Teléfono / contacto",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-01-08",
+     "texto": "Correo electrónico",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-01-09",
+     "texto": "Dirección / sector",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-01-10",
+     "texto": "Lengua(s) del hogar",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-01-11",
+     "texto": "Centro infantil / institución",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-01-12",
+     "texto": "Curso / nivel",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-01-13",
+     "texto": "Remitido por",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-01-14",
+     "texto": "Cobertura de salud",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GPI-02",
+   "titulo": "Motivo de consulta y caracterización de la preocupación",
+   "preguntas": [
+    {
+     "id": "GPI-motivo",
+     "texto": "Motivo principal de consulta",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Remitido por"
+      }
+     ]
+    },
+    {
+     "id": "GPI-areas",
+     "texto": "Área(s) por la que consulta",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Audición",
+        "Habla",
+        "Lenguaje/comunicación",
+        "Voz",
+        "Alimentación/deglución",
+        "Motricidad orofacial"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-02-03",
+     "texto": "¿Quién identificó la preocupación?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Familia",
+        "Centro educativo",
+        "Pediatría/ORL",
+        "Otro"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Otro"
+      }
+     ]
+    },
+    {
+     "id": "GPI-02-04",
+     "texto": "¿Desde cuándo se observa?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "text",
+       "etiqueta": "Edad/fecha de inicio"
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Evolución",
+       "opciones": [
+        "Estable",
+        "Progresiva",
+        "Fluctuante",
+        "Mejoría"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-02-05",
+     "texto": "¿Ha perdido alguna habilidad que antes tenía?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál?"
+      },
+      {
+       "clave": "r03",
+       "tipo": "text",
+       "etiqueta": "¿Desde cuándo?"
+      }
+     ]
+    },
+    {
+     "id": "GPI-02-06",
+     "texto": "¿Tiene evaluaciones, diagnósticos o tratamientos previos?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Especialidad",
+       "opciones": [
+        "Fonoaudiología",
+        "Neurología",
+        "Psicología",
+        "Psiquiatría",
+        "Psicopedagogía",
+        "Terapia física",
+        "Estimulación temprana",
+        "Nutrición",
+        "Pediatría",
+        "Odontología"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Dx"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GPI-03",
+   "titulo": "Antecedentes prenatales",
+   "preguntas": [
+    {
+     "id": "GPI-03-01",
+     "texto": "Embarazo planificado",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Sí",
+        "No",
+        "No refiere"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "number",
+       "etiqueta": "N.º controles"
+      },
+      {
+       "clave": "r03",
+       "tipo": "number",
+       "etiqueta": "Edad materna"
+      }
+     ]
+    },
+    {
+     "id": "GPI-03-02",
+     "texto": "Complicaciones / condiciones maternas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Hipertensión/preeclampsia",
+        "Diabetes",
+        "Tiroides",
+        "Anemia",
+        "Sangrados",
+        "Amenaza de aborto",
+        "Otra"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Trimestre de la amenaza de aborto"
+      },
+      {
+       "clave": "r03",
+       "tipo": "textarea",
+       "etiqueta": "Especifique"
+      }
+     ]
+    },
+    {
+     "id": "GPI-03-03",
+     "texto": "Infecciones durante el embarazo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Citomegalovirus",
+        "Toxoplasmosis",
+        "Rubéola",
+        "Sífilis",
+        "Herpes",
+        "Zika",
+        "Otra",
+        "Ninguna"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Otra"
+      }
+     ]
+    },
+    {
+     "id": "GPI-03-04",
+     "texto": "Exposición a sustancias / medicamentos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Alcohol",
+        "Tabaco",
+        "Drogas",
+        "Medicamentos",
+        "No refiere"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Medicamentos"
+      }
+     ]
+    },
+    {
+     "id": "GPI-03-05",
+     "texto": "Observaciones relevantes (prenatales)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GPI-04",
+   "titulo": "Antecedentes perinatales y postnatales",
+   "preguntas": [
+    {
+     "id": "GPI-04-01",
+     "texto": "Semana de gestación",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "number",
+       "etiqueta": "Semanas"
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "opciones": [
+        "A término (38-40)",
+        "Pretérmino (37 o menos)",
+        "Postérmino (41 o más)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-04-02",
+     "texto": "Tipo de parto",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Eutócico/ vaginal",
+        "Distócico/Instrumentado",
+        "Cesárea"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-04-03",
+     "texto": "Complicaciones en el parto",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "opciones": [
+        "Anoxia",
+        "Hipoxia",
+        "Ictericia",
+        "Cianosis",
+        "Malformaciones congénitas",
+        "Otras complicaciones"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Indique cuál"
+      }
+     ]
+    },
+    {
+     "id": "GPI-04-04",
+     "texto": "Recién nacido",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "lista",
+       "etiqueta": "Medidas",
+       "opciones": [
+        "Peso (g)",
+        "Talla (cm)",
+        "Perímetro cefálico (cm)",
+        "APGAR 1'",
+        "APGAR 5'"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-04-05",
+     "texto": "¿Lloró al nacer?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-04-06",
+     "texto": "Reanimación",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-04-07",
+     "texto": "Periodo neonatal",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "UCIN",
+        "Ventilación mecánica / ECMO",
+        "Ictericia con fototerapia / exanguinotransfusión",
+        "Sepsis / meningitis",
+        "Aminoglucósidos / ototóxicos",
+        "Convulsiones"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Tiempo en UCIN"
+      }
+     ]
+    },
+    {
+     "id": "GPI-04-08",
+     "texto": "Alimentación neonatal",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Lactancia materna directa",
+        "Artificial",
+        "Mixta",
+        "Dificultad de succión o agarre"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "¿Hasta qué edad?"
+      }
+     ]
+    },
+    {
+     "id": "GPI-04-09",
+     "texto": "Aparición de los primeros dientes",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "text"
+      }
+     ]
+    },
+    {
+     "id": "GPI-04-10",
+     "texto": "Tamizaje auditivo neonatal (OEA)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Pasa",
+        "No pasa",
+        "No realizado",
+        "Se desconoce"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Fecha"
+      }
+     ]
+    },
+    {
+     "id": "GPI-04-11",
+     "texto": "Observaciones relevantes (perinatales y postnatales)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GPI-05",
+   "titulo": "Antecedentes médicos y de salud",
+   "preguntas": [
+    {
+     "id": "GPI-05-01",
+     "texto": "Otitis / infecciones de oído recurrentes",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Especificaciones (inicio, frecuencia, tratamiento)"
+      }
+     ]
+    },
+    {
+     "id": "GPI-05-02",
+     "texto": "Hospitalizaciones o cirugías (tubos de ventilación, adenoamigdalectomía, queiloplastia/palatoplastia, cardiaca). Especifique cuál.",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Especificaciones (inicio, frecuencia, tratamiento)"
+      }
+     ]
+    },
+    {
+     "id": "GPI-05-03",
+     "texto": "Síndrome o condición del neurodesarrollo diagnosticada",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Especificaciones (inicio, frecuencia, tratamiento)"
+      }
+     ]
+    },
+    {
+     "id": "GPI-05-04",
+     "texto": "Enfermedad respiratoria / alergias",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Especificaciones (inicio, frecuencia, tratamiento)"
+      }
+     ]
+    },
+    {
+     "id": "GPI-05-05",
+     "texto": "Medicación actual (especificar)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Especificaciones (inicio, frecuencia, tratamiento)"
+      }
+     ]
+    },
+    {
+     "id": "GPI-05-06",
+     "texto": "Otros antecedentes médicos relevantes",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Especificaciones (inicio, frecuencia, tratamiento)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GPI-06",
+   "titulo": "Antecedentes familiares",
+   "preguntas": [
+    {
+     "id": "GPI-06-01",
+     "texto": "Antecedentes familiares de",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Lenguaje/habla",
+        "Audición",
+        "Voz",
+        "Deglución/alimentación",
+        "Neurodesarrollo",
+        "No refiere"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Especifique"
+      }
+     ]
+    },
+    {
+     "id": "GPI-06-02",
+     "texto": "Otros antecedentes familiares relevantes",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GPI-07",
+   "titulo": "Contexto social",
+   "preguntas": [
+    {
+     "id": "GPI-familia",
+     "texto": "Composición familiar (incluya a los padres y hermanos aunque no vivan con el usuario)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "tabla",
+       "columnas": [
+        "Nombre",
+        "Parentesco",
+        "Sexo",
+        "Edad",
+        "Convivencia",
+        "Nivel de escolaridad",
+        "Ocupación"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-padres",
+     "texto": "Relación entre los padres",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Unidos",
+        "Separados o divorciados",
+        "No aplica o se desconoce"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-07-03",
+     "texto": "¿Con quién vive actualmente el niño/adolescente?",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-07-04",
+     "texto": "¿Quién es la persona a cargo principal de su cuidado?",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-07-05",
+     "texto": "Relación intrafamiliar (separación, fallecimiento de un familiar, nueva pareja de los padres, etc.)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-07-06",
+     "texto": "Análisis familiar · Según el número de miembros",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Familia pequeña (1 - 3 miembros)",
+        "Familia mediana (4-6 miembros)",
+        "Familia grande (+ de 6 miembros)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-07-07",
+     "texto": "Análisis familiar · Según la ontogénesis",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Familia nuclear (hasta 2 generaciones)",
+        "Familia extensa (varias generaciones del mismo grupo sanguíneo)",
+        "Familia ampliada (incluye parientes lejanos)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GPI-08",
+   "titulo": "Antecedentes del desarrollo",
+   "preguntas": [
+    {
+     "id": "GPI-motor",
+     "texto": "Desarrollo motor",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "lista",
+       "etiqueta": "Edad aproximada o «no sabe»",
+       "opciones": [
+        "Control cefálico",
+        "Sedestación",
+        "Gateo",
+        "Camina con apoyo",
+        "Camina solo",
+        "Salta",
+        "Corre",
+        "Bipedestación"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-02",
+     "texto": "Desarrollo del lenguaje y habla · Balbuceo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-03",
+     "texto": "Desarrollo del lenguaje y habla · Vocalización",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-04",
+     "texto": "Desarrollo del lenguaje y habla · Juego vocal",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-05",
+     "texto": "Desarrollo del lenguaje y habla · Silabeo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-06",
+     "texto": "Desarrollo del lenguaje y habla · Primeras palabras",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuáles?"
+      },
+      {
+       "clave": "r03",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-07",
+     "texto": "Desarrollo del lenguaje y habla · Oraciones de dos palabras",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplos"
+      },
+      {
+       "clave": "r03",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-08",
+     "texto": "Desarrollo del lenguaje y habla · Oraciones de tres o más palabras",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplos"
+      },
+      {
+       "clave": "r03",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-09",
+     "texto": "Desarrollo del lenguaje y habla · Formulación lingüística completa",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-10",
+     "texto": "Desarrollo del lenguaje y habla · Sabe cómo se llaman los objetos de su entorno",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-11",
+     "texto": "Desarrollo del lenguaje y habla · Reconoce la fuente sonora / responde a su nombre",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-12",
+     "texto": "Desarrollo del lenguaje y habla · Se entiende lo que dice",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-13",
+     "texto": "Desarrollo del lenguaje y habla · Las personas que no son de la familia tienen dificultad para entenderle",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-14",
+     "texto": "Desarrollo del lenguaje y habla · ¿Habla o entiende menos que otros niños de su edad?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-15",
+     "texto": "Desarrollo del lenguaje y habla · ¿Ha perdido palabras o habilidades comunicativas que ya tenía?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-16",
+     "texto": "Desarrollo del lenguaje y habla · ¿Repite sonidos o sílabas, alarga sonidos o se «traba» al hablar?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-17",
+     "texto": "Desarrollo del lenguaje y habla · ¿Casi no mira a los ojos, no señala, no muestra objetos o no responde cuando lo llaman?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-18",
+     "texto": "Desarrollo del lenguaje y habla · ¿Presenta dificultad para pronunciar algunas palabras?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuáles?"
+      },
+      {
+       "clave": "r03",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-19",
+     "texto": "Desarrollo del lenguaje y habla · ¿Tiene fisura de labio o paladar, voz muy nasal o salida de aire/líquido por la nariz?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Edad / observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-20",
+     "texto": "Ejemplos de palabras, frases o formas de comunicación actuales",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-08-21",
+     "texto": "Observaciones generales del desarrollo",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GPI-09",
+   "titulo": "Antecedentes sociales, habilidades sociales y autonomía",
+   "preguntas": [
+    {
+     "id": "GPI-09-01",
+     "texto": "¿Tiene amigos de su edad?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-09-02",
+     "texto": "¿Inicia, mantiene y termina conversaciones de manera adecuada?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-09-03",
+     "texto": "¿Cómo resuelve conflictos con otros (agresión, aislamiento, mediación verbal)?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-09-04",
+     "texto": "Es capaz de expresar sus emociones y necesidades de forma adecuada",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-09-05",
+     "texto": "¿Presenta dificultad para integrarse a grupos nuevos?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-09-06",
+     "texto": "¿Reconoce y respeta las normas y límites establecidos por adultos?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-09-07",
+     "texto": "Intereses personales · Deportes",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál?"
+      }
+     ]
+    },
+    {
+     "id": "GPI-09-08",
+     "texto": "Intereses personales · Lectura",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Temas de su preferencia"
+      }
+     ]
+    },
+    {
+     "id": "GPI-09-09",
+     "texto": "Intereses personales · Uso de pantallas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál?"
+      },
+      {
+       "clave": "r03",
+       "tipo": "text",
+       "etiqueta": "Tiempo de exposición diaria"
+      }
+     ]
+    },
+    {
+     "id": "GPI-09-10",
+     "texto": "Rutinas de autocuidado que lleva a cabo de manera independiente",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "lista",
+       "etiqueta": "Registro",
+       "opciones": [
+        "Se baña solo",
+        "Requiere ayuda",
+        "Come solo",
+        "Control de esfínteres",
+        "Se cepilla solo los dientes"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-09-11",
+     "texto": "En adolescentes",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "lista",
+       "etiqueta": "Registro",
+       "opciones": [
+        "Usa solo el transporte público",
+        "Maneja su dinero adecuadamente",
+        "Es responsable ante sus compromisos"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GPI-10",
+   "titulo": "Antecedentes de audición y mórbidos",
+   "preguntas": [
+    {
+     "id": "GPI-10-01",
+     "texto": "Audiometría",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Resultado"
+      }
+     ]
+    },
+    {
+     "id": "GPI-10-02",
+     "texto": "Preocupación familiar por audición",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Qué observan?"
+      }
+     ]
+    },
+    {
+     "id": "GPI-10-03",
+     "texto": "Otitis / cirugía de oído / fármacos ototóxicos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-10-04",
+     "texto": "Exposición a ruido intenso",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-10-05",
+     "texto": "Respuesta al nombre / sonidos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "No responde",
+        "Sí responde"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-10-06",
+     "texto": "Uso de dispositivos auditivos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "No",
+        "Audífono",
+        "Implante coclear",
+        "Vía ósea",
+        "Otro"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Otro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GPI-11",
+   "titulo": "Alimentación, deglución y motricidad orofacial",
+   "preguntas": [
+    {
+     "id": "GPI-11-01",
+     "texto": "Historia de alimentación · Dificultades en succión / agarre",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "opciones": [
+        "Dolor",
+        "Pérdida de sello labial",
+        "Fatiga",
+        "Tos",
+        "Atragantamiento",
+        "Otros"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Otros"
+      }
+     ]
+    },
+    {
+     "id": "GPI-11-02",
+     "texto": "Introducción de alimentación complementaria",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "text",
+       "etiqueta": "Edad aproximada"
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "opciones": [
+        "Sin dificultad",
+        "Con dificultad"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Dificultad"
+      }
+     ]
+    },
+    {
+     "id": "GPI-11-03",
+     "texto": "Texturas aceptadas actualmente",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Líquidos",
+        "Semisólido",
+        "Sólidos",
+        "Variadas"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-11-04",
+     "texto": "Selectividad alimentaria",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Alimentos/texturas rechazados"
+      }
+     ]
+    },
+    {
+     "id": "GPI-11-05",
+     "texto": "Duración habitual de comida",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "number",
+       "etiqueta": "Minutos"
+      }
+     ]
+    },
+    {
+     "id": "GPI-11-06",
+     "texto": "El niño come solo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GPI-11-07",
+     "texto": "Motricidad orofacial y hábitos · Sialorrea",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-11-08",
+     "texto": "Motricidad orofacial y hábitos · Respiración oral / ronquido",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-11-09",
+     "texto": "Motricidad orofacial y hábitos · Succión digital / chupete / otros hábitos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-11-10",
+     "texto": "Motricidad orofacial y hábitos · Frenillo lingual / intervención previa",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "No",
+        "Sí",
+        "Sospecha"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-11-11",
+     "texto": "Motricidad orofacial y hábitos · Fisura labio-palatina / cirugía",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Equipo tratante / fechas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GPI-12",
+   "titulo": "Voz y respiración",
+   "preguntas": [
+    {
+     "id": "GPI-12-01",
+     "texto": "Calidad vocal percibida",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Normal",
+        "Ronca",
+        "Áspera",
+        "Soplosidad",
+        "Tensa",
+        "Débil",
+        "Muy aguda"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-12-02",
+     "texto": "Duración / frecuencia del cambio vocal",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "text",
+       "etiqueta": "Inicio"
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Frecuencia"
+      },
+      {
+       "clave": "r03",
+       "tipo": "text",
+       "etiqueta": "Duración"
+      }
+     ]
+    },
+    {
+     "id": "GPI-12-03",
+     "texto": "Llanto (lactantes)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Habitual",
+        "Ronco",
+        "Débil",
+        "Muy agudo",
+        "Afónico por momentos"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-12-04",
+     "texto": "Uso vocal",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Adecuado",
+        "Gritos frecuentes",
+        "Sobreesfuerzo",
+        "No valorado"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-12-05",
+     "texto": "Respiración",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Nasal",
+        "Oral",
+        "Mixta"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-12-06",
+     "texto": "Ronquido / pausas / ruido respiratorio",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-12-07",
+     "texto": "Estridor / dificultad respiratoria",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-12-08",
+     "texto": "Intubación / cirugía de cuello u otras",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-12-09",
+     "texto": "Valoración ORL / laringoscopia previa",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Fecha / resultado"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GPI-13",
+   "titulo": "Antecedentes escolares",
+   "preguntas": [
+    {
+     "id": "GPI-13-01",
+     "texto": "¿En qué año/grado se encuentra actualmente?",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-13-02",
+     "texto": "Horario de clases",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "lista",
+       "etiqueta": "Horario",
+       "opciones": [
+        "Jornada matutina",
+        "Jornada vespertina"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-13-03",
+     "texto": "Rendimiento académico (según docente y familia)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Adecuado",
+        "Bajo"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Bajo en",
+       "opciones": [
+        "Lenguaje",
+        "Matemáticas",
+        "Inglés",
+        "Otras"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-13-04",
+     "texto": "Lectura y escritura",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Acorde",
+        "Lenta",
+        "Errores frecuentes",
+        "Comprensión baja"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-13-05",
+     "texto": "Repetición de año / cambios de escuela",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-13-06",
+     "texto": "Tipo de institución educativa",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Pública",
+        "Privada",
+        "Regular",
+        "Educación inclusiva"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GPI-13-07",
+     "texto": "Necesidades educativas específicas / adaptaciones curriculares",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Grado"
+      }
+     ]
+    },
+    {
+     "id": "GPI-13-08",
+     "texto": "Apoyo del DECE / equipo de inclusión",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Otra"
+      }
+     ]
+    },
+    {
+     "id": "GPI-13-09",
+     "texto": "¿Existe sospecha o antecedentes de bullying/acoso escolar?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GPI-14",
+   "titulo": "Impacto funcional en las actividades de la vida diaria (CIF)",
+   "ayuda": "Pregunte por el desempeño en la vida diaria (qué hace realmente, en su entorno habitual).",
+   "preguntas": [
+    {
+     "id": "GPI-cif-d115",
+     "texto": "Escuchar en clase (d115)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GPI-cif-d140-d145",
+     "texto": "Aprender a leer / escribir (d140–d145)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GPI-cif-d166",
+     "texto": "Leer / escribir (d166 / d170)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GPI-cif-d310",
+     "texto": "Comprender mensajes hablados (d310)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GPI-cif-d330",
+     "texto": "Hablar (exposiciones, participar) (d330)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GPI-cif-d350",
+     "texto": "Conversación (d350)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GPI-cif-d360",
+     "texto": "Uso de dispositivos (teléfono, videollamada) (d360)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GPI-cif-d720",
+     "texto": "Relaciones interpersonales complejas (d720)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GPI-cif-d820",
+     "texto": "Educación escolar / superior (d820 / d830)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GPI-cif-d550",
+     "texto": "Comer (recreo, comedor) (d550)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GPI-cif-d920",
+     "texto": "Recreación y ocio (deporte, música) (d920)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GPI-14-12",
+     "texto": "Factores ambientales · Familia / cuidadores (e310, e340)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    },
+    {
+     "id": "GPI-14-13",
+     "texto": "Factores ambientales · Productos y tecnología (e125, e1150)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    },
+    {
+     "id": "GPI-14-14",
+     "texto": "Factores ambientales · Servicios de salud / educación (e580, e585)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    },
+    {
+     "id": "GPI-14-15",
+     "texto": "Factores ambientales · Actitudes del entorno (e410–e460)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    },
+    {
+     "id": "GPI-14-16",
+     "texto": "Factores ambientales · Ambiente físico / ruido (e250)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GPI-15",
+   "titulo": "Señales de alerta clínicas de este grupo etario",
+   "ayuda": "Sirve para decidir qué áreas requieren exploración prioritaria. Una respuesta positiva no constituye un diagnóstico. Ante señales de alarma clínica, comunicar al tutor/profesional responsable y registrar la derivación correspondiente. La llena el evaluador según la información obtenida en la ficha.",
+   "preguntas": [
+    {
+     "id": "GPI-15-01",
+     "texto": "Desarrollo: Regresión: pérdida de palabras, habilidades comunicativas o sociales previamente adquiridas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Pediatría / Neuropediatría"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-15-02",
+     "texto": "Audición: Preocupación persistente por la audición / no responde al nombre / tamizaje neonatal no realizado o referido sin seguimiento",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Audiología / Otorrinolaringología (ORL)"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-15-03",
+     "texto": "Lenguaje: Ausencia o escasez marcada de habilidades comunicativas esperadas para la edad",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Recibir terapia de lenguaje",
+        "Estimulación temprana"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-15-04",
+     "texto": "Comunicación social: Escasa atención conjunta, señalamiento o respuesta social",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Psicología",
+        "Neuropsicología"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-15-05",
+     "texto": "Habla: Habla difícil de comprender para el entorno o preocupación importante por la producción de sonidos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Asistir a terapia de lenguaje",
+        "Neuropediatra"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-15-06",
+     "texto": "Fluidez: Bloqueos/prolongaciones/repeticiones con tensión o evitación",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Asistir a terapia de lenguaje",
+        "Psicología"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-15-07",
+     "texto": "Voz / respiración: Ronquera persistente, afonía, estridor o dificultad respiratoria",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Otorrinolaringología pediátrica (ORL)",
+        "Neumólogo pediatra"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-15-08",
+     "texto": "Alimentación/deglución: Tos, atragantamiento, cambio de color, fatiga o signos respiratorios durante alimentación",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Pediatría",
+        "Nutrición",
+        "Gastroenterología",
+        "Neumología"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-15-09",
+     "texto": "General: Pérdida de peso, deshidratación o neumonías recurrentes",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Pediatría",
+        "Nutrición",
+        "Gastroenterología"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GPI-15-10",
+     "texto": "Protección: Indicios de negligencia, maltrato o situación que requiera activar protocolo institucional",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Protocolo institucional"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GPI-16",
+   "titulo": "Expectativas de la familia y cierre de la entrevista",
+   "preguntas": [
+    {
+     "id": "GPI-expectativas",
+     "texto": "¿Qué espera la familia de la evaluación fonoaudiológica?",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-16-02",
+     "texto": "¿Cuál es la principal preocupación de la familia actualmente?",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-16-03",
+     "texto": "¿Qué cambios consideran más importantes en la vida diaria del niño/a?",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GPI-16-04",
+     "texto": "Información adicional que la familia desea aportar",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GPI-17",
+   "titulo": "Síntesis y plan de evaluación",
+   "ayuda": "Conecta la anamnesis con la evaluación y con el informe: solo las áreas marcadas se evalúan y se reportan.",
+   "preguntas": [
+    {
+     "id": "GPI-plan-audicion",
+     "texto": "Audición",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GPI-plan-habla",
+     "texto": "Habla",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GPI-plan-lenguaje",
+     "texto": "Lenguaje",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GPI-plan-voz",
+     "texto": "Voz",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GPI-plan-deglucion",
+     "texto": "Deglución",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GPI-derivacion",
+     "texto": "Derivación previa a la evaluación",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "No requiere",
+        "Médico / ORL",
+        "Audiología",
+        "Neurología / pediatría",
+        "Urgencias (señal de alerta)"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GPI-18",
+   "titulo": "Consentimiento y registro profesional",
+   "ayuda": "El tutor de la universidad firmará únicamente si estuvo presente al momento de llenar la ficha.",
+   "preguntas": [
+    {
+     "id": "GPI-18-01",
+     "texto": "Evaluador(a)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Nombre y apellido"
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Fecha"
+      }
+     ]
+    },
+    {
+     "id": "GPI-18-02",
+     "texto": "Tutor(a) / supervisor(a) (universidad)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Nombre y apellido"
+      },
+      {
+       "clave": "r02",
+       "tipo": "text",
+       "etiqueta": "Fecha"
+      }
+     ]
+    },
+    {
+     "id": "GPI-18-03",
+     "texto": "Paciente / representante",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Nombre y apellido / CI"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

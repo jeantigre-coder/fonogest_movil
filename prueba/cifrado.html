@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prueba de cifrado · FonoGest Móvil</title>
+<style>
+  :root { --fondo: #f3f6fb; --papel: #ffffff; --tinta: #14213d; --tenue: #5a6785; --acento: #1d6fa5; --linea: #d6deea; --ok: #1f7a4d; --error: #b3261e; }
+  @media (prefers-color-scheme: dark) { :root { --fondo: #0f1729; --papel: #17223a; --tinta: #e8eefb; --tenue: #9fb0cf; --acento: #5fb0e6; --linea: #2a3a5c; --ok: #6fd3a0; --error: #ff8a80; } }
+  body { margin: 0; background: var(--fondo); color: var(--tinta); font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 1.4rem; margin: 0 0 4px; }
+  p { color: var(--tenue); margin: 0 0 16px; }
+  label { display: block; font-weight: 600; margin: 16px 0 6px; }
+  textarea { width: 100%; box-sizing: border-box; min-height: 110px; padding: 10px; border: 1px solid var(--linea); border-radius: 10px; background: var(--papel); color: var(--tinta); font: 13px/1.4 ui-monospace, monospace; }
+  button { margin-top: 16px; min-height: 48px; padding: 0 20px; border: 0; border-radius: 12px; background: var(--acento); color: #fff; font-size: 1rem; font-weight: 600; }
+  #estado { font-weight: 600; margin-top: 12px; }
+  .ok { color: var(--ok); } .error { color: var(--error); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Prueba de cifrado</h1>
+  <p>Fase 1 del plan móvil. Pega la llave pública que muestra FonoGest en la laptop, cifra un registro ficticio y lleva el sobre a la laptop para abrirlo. Nada sale de esta página.</p>
+  <label for="llave">Llave pública de la laptop</label>
+  <textarea id="llave" spellcheck="false" placeholder="MIIBojANBgkqhkiG9w0BAQEFAAOCAY8A…"></textarea>
+  <label for="registro">Registro ficticio (JSON)</label>
+  <textarea id="registro" spellcheck="false"></textarea>
+  <button id="cifrar" type="button">Cifrar</button>
+  <p id="estado" role="status"></p>
+  <label for="sobre">Sobre cifrado (lo que se subiría al buzón)</label>
+  <textarea id="sobre" readonly spellcheck="false"></textarea>
+</main>
+<script type="module">
+  import { SCHEMA_VER, importarLlavePublica, cerrarSobre } from '../js/sobre.js';
+  const $ = id => document.getElementById(id);
+  $('registro').value = JSON.stringify({
+    schema_ver: SCHEMA_VER, id: crypto.randomUUID(), kind: 'anamnesis', form_id: 'GNA', form_version: 1,
+    captured_at: new Date().toISOString(), device_label: 'Prueba de cifrado',
+    patient: { cedula: '0000000000', nombres: 'Paciente', apellidos: 'Ficticio', fecha_nacimiento: '2018-04-12', sexo: 'F', institucion: 'Escuela ficticia', curso: '3.º' },
+    answers: { 'GNA-motivo': { estado: 'Registrado', texto: 'Cambia la /r/ por /l/ (dato ficticio) · ñandú' } }, notes: 'Registro de prueba',
+  }, null, 2);
+  $('cifrar').addEventListener('click', async () => {
+    const estado = $('estado');
+    estado.className = ''; estado.textContent = 'Cifrando…';
+    try {
+      const registro = JSON.parse($('registro').value);
+      const fila = await cerrarSobre(await importarLlavePublica($('llave').value.trim()), registro);
+      $('sobre').value = JSON.stringify(fila, null, 2);
+      estado.className = 'ok'; estado.textContent = 'Sobre listo. Cópialo y ábrelo en la laptop.';
+    } catch (e) {
+      estado.className = 'error'; estado.textContent = e.message || 'No se pudo cifrar.';
+    }
+  });
+</script>
+</body>
+</html>

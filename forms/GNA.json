@@ -1,0 +1,4191 @@
+{
+ "formato": 1,
+ "form_id": "GNA",
+ "form_version": 1,
+ "kind": "anamnesis",
+ "titulo": "Anamnesis · Niñez y adolescencia (6 a 18 años)",
+ "documento": "Anamnesis fonoaudiológica integral 6 a 18 años (Universidad de Cuenca)",
+ "edades": {
+  "desde": 6,
+  "hasta": 18
+ },
+ "secciones": [
+  {
+   "id": "GNA-01",
+   "titulo": "Datos de la aplicación",
+   "preguntas": [
+    {
+     "id": "GNA-01-01",
+     "texto": "Institución / centro",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-01-02",
+     "texto": "Servicio / unidad",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-01-03",
+     "texto": "N.º historia clínica / expediente",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-01-04",
+     "texto": "Evaluador(a)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-01-05",
+     "texto": "Tutor(a) / supervisor(a)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-01-06",
+     "texto": "Consentimiento informado",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Firmado por representante legal",
+        "Asentimiento del menor"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-02",
+   "titulo": "Datos de identificación y contacto",
+   "ayuda": "Nombre, fecha de nacimiento y sexo se toman de la ficha del paciente.",
+   "preguntas": [
+    {
+     "id": "GNA-02-01",
+     "texto": "Cédula",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-02-02",
+     "texto": "Etapa",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Niñez (6–11)",
+        "Adolescencia (12–18)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-02-03",
+     "texto": "Representante legal · Parentesco",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-02-04",
+     "texto": "Teléfono representante",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-02-05",
+     "texto": "Teléfono del adolescente (si autoriza)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-02-06",
+     "texto": "Correo",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-02-07",
+     "texto": "Dirección / sector",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-02-08",
+     "texto": "Unidad educativa",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-02-09",
+     "texto": "Año / curso",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-02-10",
+     "texto": "Docente tutor de la institución (contacto)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-02-11",
+     "texto": "Idioma del hogar",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-02-12",
+     "texto": "Tipo de seguro (público, privado)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-02-13",
+     "texto": "Remitido por",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-03",
+   "titulo": "Resumen pre, peri y postnatal",
+   "preguntas": [
+    {
+     "id": "GNA-03-01",
+     "texto": "Embarazo · Edad materna durante el embarazo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "number",
+       "etiqueta": "Años"
+      }
+     ]
+    },
+    {
+     "id": "GNA-03-02",
+     "texto": "Embarazo · Amenaza de aborto",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Trimestre"
+      }
+     ]
+    },
+    {
+     "id": "GNA-03-03",
+     "texto": "Embarazo · Consumió medicamentos durante el embarazo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuáles?"
+      }
+     ]
+    },
+    {
+     "id": "GNA-03-04",
+     "texto": "Embarazo · Cursó alguna enfermedad como diabetes gestacional, etc.",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál?"
+      }
+     ]
+    },
+    {
+     "id": "GNA-03-05",
+     "texto": "Antecedentes perinatales · Parto",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Término",
+        "Pretérmino",
+        "Postérmino"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-03-06",
+     "texto": "Antecedentes perinatales · Tipo de parto",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Vaginal",
+        "Cesárea"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "En caso de cesárea, ¿cuál fue el motivo?"
+      }
+     ]
+    },
+    {
+     "id": "GNA-03-07",
+     "texto": "Antecedentes perinatales · El parto fue",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Eutócico",
+        "Distócico",
+        "Uso de fórceps u otros instrumentos"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-03-08",
+     "texto": "Antecedentes perinatales · Tipo de posición al nacer",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Cefálica",
+        "Podálica",
+        "Transversa"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-03-09",
+     "texto": "Antecedentes perinatales · Lloró al nacer",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-03-10",
+     "texto": "Antecedentes perinatales · Peso, talla y APGAR al nacer",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "lista",
+       "etiqueta": "Registro",
+       "opciones": [
+        "Peso",
+        "Talla",
+        "APGAR"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-03-11",
+     "texto": "Antecedentes postnatales · Requirió UCIN",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Por qué?"
+      }
+     ]
+    },
+    {
+     "id": "GNA-03-12",
+     "texto": "Antecedentes postnatales · Ha estado hospitalizado",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "number",
+       "etiqueta": "¿Cuántas veces?"
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Por qué?"
+      }
+     ]
+    },
+    {
+     "id": "GNA-03-13",
+     "texto": "¿Ha recibido terapia anteriormente?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Indique en qué área"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-04",
+   "titulo": "Antecedentes médicos",
+   "preguntas": [
+    {
+     "id": "GNA-04-01",
+     "texto": "Otitis recurrentes, tubos de ventilación, perforación o cirugía de oído",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Profesional responsable del diagnóstico"
+      },
+      {
+       "clave": "r03",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (fecha del diagnóstico, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-04-02",
+     "texto": "Enfermedades neurológicas, epilepsia, TCE, parálisis cerebral o síndrome genético",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Profesional responsable del diagnóstico"
+      },
+      {
+       "clave": "r03",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (fecha del diagnóstico, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-04-03",
+     "texto": "Diagnóstico de TDAH, TEA, discapacidad intelectual, trastorno del aprendizaje u otro trastorno del neurodesarrollo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Profesional responsable del diagnóstico"
+      },
+      {
+       "clave": "r03",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (fecha del diagnóstico, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-04-04",
+     "texto": "Asma, rinitis alérgica, reflujo, respiración oral o apnea del sueño o si presenta algún tipo de alergia",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Profesional responsable del diagnóstico"
+      },
+      {
+       "clave": "r03",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (fecha del diagnóstico, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-04-05",
+     "texto": "Adenoamigdalectomía, cirugías de fisura, ortodoncia",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Profesional responsable del diagnóstico"
+      },
+      {
+       "clave": "r03",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (fecha del diagnóstico, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-04-06",
+     "texto": "Tratamiento oncológico",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Profesional responsable del diagnóstico"
+      },
+      {
+       "clave": "r03",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (fecha del diagnóstico, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-04-07",
+     "texto": "Antecedentes psicológicos - psiquiátricos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Profesional responsable del diagnóstico"
+      },
+      {
+       "clave": "r03",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (fecha del diagnóstico, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-04-08",
+     "texto": "Antecedentes oftalmológicos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Profesional responsable del diagnóstico"
+      },
+      {
+       "clave": "r03",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (fecha del diagnóstico, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-04-09",
+     "texto": "Otras cirugías - antecedentes",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Profesional responsable del diagnóstico"
+      },
+      {
+       "clave": "r03",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (fecha del diagnóstico, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-04-10",
+     "texto": "Medicación actual (especificar) - ototóxico",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Profesional responsable del diagnóstico"
+      },
+      {
+       "clave": "r03",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (fecha del diagnóstico, frecuencia, detalle)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-05",
+   "titulo": "Antecedentes familiares",
+   "preguntas": [
+    {
+     "id": "GNA-05-01",
+     "texto": "Hipoacusia de inicio temprano en la familia",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-05-02",
+     "texto": "Trastornos del lenguaje, lectura/escritura, tartamudez",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-05-03",
+     "texto": "Disfonía o voz ronca en familiares cercanos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-05-04",
+     "texto": "Antecedentes neurológicos (epilepsia, parálisis cerebral, enfermedades neurodegenerativas)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-05-05",
+     "texto": "Antecedentes de trastornos del neurodesarrollo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-05-06",
+     "texto": "Algún familiar presenta un trastorno psicológico / psiquiátrico",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-06",
+   "titulo": "Contexto social",
+   "preguntas": [
+    {
+     "id": "GNA-familia",
+     "texto": "Composición familiar (incluya a los padres y hermanos aunque no vivan con el usuario)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "tabla",
+       "columnas": [
+        "Nombre",
+        "Parentesco",
+        "Sexo",
+        "Edad",
+        "Convivencia",
+        "Nivel de escolaridad",
+        "Ocupación"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-padres",
+     "texto": "Relación entre los padres",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Unidos",
+        "Separados o divorciados",
+        "No aplica o se desconoce"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-06-03",
+     "texto": "¿Con quién vive actualmente el niño/adolescente?",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-06-04",
+     "texto": "¿Quién es la persona a cargo principal de su cuidado?",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-06-05",
+     "texto": "Relación intrafamiliar (separación, fallecimiento de un familiar, nueva pareja de los padres, etc.)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-06-06",
+     "texto": "Análisis familiar · Según el número de miembros",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Familia pequeña (1 - 3 miembros)",
+        "Familia mediana (4-6 miembros)",
+        "Familia grande (+ de 6 miembros)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-06-07",
+     "texto": "Análisis familiar · Según la ontogénesis",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Familia nuclear (hasta 2 generaciones)",
+        "Familia extensa (varias generaciones del mismo grupo sanguíneo)",
+        "Familia ampliada (incluye parientes lejanos)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-07",
+   "titulo": "Antecedentes sociales, habilidades sociales y autonomía",
+   "preguntas": [
+    {
+     "id": "GNA-07-01",
+     "texto": "¿Tiene amigos de su edad?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GNA-07-02",
+     "texto": "¿Inicia, mantiene y termina conversaciones de manera adecuada?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GNA-07-03",
+     "texto": "¿Cómo resuelve conflictos con otros (agresión, aislamiento, mediación verbal)?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GNA-07-04",
+     "texto": "Es capaz de expresar sus emociones y necesidades de forma adecuada",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GNA-07-05",
+     "texto": "¿Presenta dificultad para integrarse a grupos nuevos?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GNA-07-06",
+     "texto": "¿Reconoce y respeta las normas y límites establecidos por adultos?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones"
+      }
+     ]
+    },
+    {
+     "id": "GNA-07-07",
+     "texto": "Intereses personales · Deportes",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál?"
+      }
+     ]
+    },
+    {
+     "id": "GNA-07-08",
+     "texto": "Intereses personales · Lectura",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Temas de su preferencia"
+      }
+     ]
+    },
+    {
+     "id": "GNA-07-09",
+     "texto": "Intereses personales · Uso de pantallas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "¿Cuál?"
+      },
+      {
+       "clave": "r03",
+       "tipo": "text",
+       "etiqueta": "Tiempo de exposición diaria"
+      }
+     ]
+    },
+    {
+     "id": "GNA-07-10",
+     "texto": "Rutinas de autocuidado que lleva a cabo de manera independiente",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "lista",
+       "etiqueta": "Registro",
+       "opciones": [
+        "Se baña solo",
+        "Requiere ayuda",
+        "Come solo",
+        "Control de esfínteres",
+        "Se cepilla solo los dientes"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-07-11",
+     "texto": "En adolescentes",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "lista",
+       "etiqueta": "Registro",
+       "opciones": [
+        "Usa solo el transporte público",
+        "Maneja su dinero adecuadamente",
+        "Es responsable ante sus compromisos"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-08",
+   "titulo": "Historia educativa",
+   "preguntas": [
+    {
+     "id": "GNA-08-01",
+     "texto": "¿En qué año/grado se encuentra actualmente?",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-08-02",
+     "texto": "Horario de clases",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "lista",
+       "etiqueta": "Horario",
+       "opciones": [
+        "Jornada matutina",
+        "Jornada vespertina"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-08-03",
+     "texto": "Rendimiento académico (según docente y familia)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Adecuado",
+        "Bajo"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Bajo en",
+       "opciones": [
+        "Lenguaje",
+        "Matemáticas",
+        "Inglés",
+        "Otras"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GNA-08-04",
+     "texto": "Lectura y escritura",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Acorde",
+        "Lenta",
+        "Errores frecuentes",
+        "Comprensión baja"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-08-05",
+     "texto": "Repetición de año / cambios de escuela",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-08-06",
+     "texto": "Tipo de institución educativa",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Pública",
+        "Privada",
+        "Regular",
+        "Educación inclusiva"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-08-07",
+     "texto": "Necesidades educativas específicas / adaptaciones curriculares",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Grado"
+      }
+     ]
+    },
+    {
+     "id": "GNA-08-08",
+     "texto": "Apoyo del DECE / equipo de inclusión",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Otra"
+      }
+     ]
+    },
+    {
+     "id": "GNA-08-09",
+     "texto": "¿Existe sospecha o antecedentes de bullying/acoso escolar?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-09",
+   "titulo": "Hábitos, vida social y adolescencia",
+   "ayuda": "En adolescentes, conversar una parte de la entrevista a solas, con consentimiento.",
+   "preguntas": [
+    {
+     "id": "GNA-09-01",
+     "texto": "Uso de auriculares / música",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "number",
+       "etiqueta": "Horas/día"
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Volumen",
+       "opciones": [
+        "Moderado",
+        "Alto",
+        "Muy alto"
+       ]
+      },
+      {
+       "clave": "r03",
+       "tipo": "yesno",
+       "etiqueta": "Conciertos / discotecas",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-09-02",
+     "texto": "Actividades con alta demanda vocal",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Canto / coro",
+        "Deportes con gritos",
+        "Teatro",
+        "Barra / porras",
+        "Instrumento de viento"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-09-03",
+     "texto": "Tabaco, vapeo, alcohol, otras sustancias",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Frecuencia"
+      }
+     ]
+    },
+    {
+     "id": "GNA-09-04",
+     "texto": "Pubertad / cambio vocal (varones 12–15 a)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "No iniciada",
+        "En curso",
+        "Completada",
+        "Voz no cambió como se esperaba"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-09-05",
+     "texto": "Relaciones con pares / acoso escolar",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Buenas",
+        "Aislamiento",
+        "Burlas o acoso relacionados con la comunicación"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-09-06",
+     "texto": "Sueño y pantallas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "lista",
+       "etiqueta": "Registro",
+       "opciones": [
+        "Horas de sueño",
+        "Pantallas/día"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-10",
+   "titulo": "Motivo de consulta, síntomas actuales y duración",
+   "preguntas": [
+    {
+     "id": "GNA-motivo",
+     "texto": "Síntoma principal (literal: las palabras del paciente / informante)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Área",
+       "opciones": [
+        "Audición",
+        "Habla",
+        "Lenguaje",
+        "Voz",
+        "Deglución"
+       ]
+      },
+      {
+       "clave": "r03",
+       "tipo": "text",
+       "etiqueta": "Inicio (fecha/edad)"
+      },
+      {
+       "clave": "r04",
+       "tipo": "text",
+       "etiqueta": "Duración"
+      },
+      {
+       "clave": "r05",
+       "tipo": "radio",
+       "etiqueta": "Curso",
+       "opciones": [
+        "Estable",
+        "Progresivo",
+        "Fluctuante",
+        "Mejora"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-10-02",
+     "texto": "Forma de inicio",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Congénito / desde el nacimiento",
+        "Progresivo",
+        "Súbito",
+        "Tras evento identificable (enfermedad, cirugía, trauma)"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GNA-10-03",
+     "texto": "Evaluaciones / tratamientos previos",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Resultado de esos tratamientos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-11",
+   "titulo": "Tamizaje por área",
+   "ayuda": "Si hay al menos una respuesta «Sí» en un área, complete su módulo.",
+   "preguntas": [
+    {
+     "id": "GNA-11-01",
+     "texto": "A. Audición · ¿Pide que le repitan, sube el volumen o parece «no prestar atención»?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-02",
+     "texto": "A. Audición · ¿Tiene dificultad para entender en el aula, en grupo o con ruido?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-03",
+     "texto": "A. Audición · ¿Tiene dolor, secreción, zumbidos o sensación de oído tapado?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-04",
+     "texto": "A. Audición · ¿Usa audífonos o implante coclear?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-05",
+     "texto": "A. Audición · ¿Escucha música muy fuerte o varias horas al día con auriculares?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-06",
+     "texto": "B. Habla · ¿Pronuncia mal algún sonido (p. ej., /r/, /s/) o le cuesta que le entiendan?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-07",
+     "texto": "B. Habla · ¿Tartamudea, se bloquea o evita hablar en público?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-08",
+     "texto": "B. Habla · ¿Habla muy rápido o de forma difícil de seguir?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-09",
+     "texto": "C. Lenguaje · ¿Le cuesta entender instrucciones, explicaciones o lo que lee?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-10",
+     "texto": "C. Lenguaje · ¿Le cuesta expresar ideas, contar algo en orden, redactar o tiene un vocabulario reducido?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-11",
+     "texto": "C. Lenguaje · ¿Tiene dificultades para leer o escribir mayores que las de sus compañeros?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-12",
+     "texto": "C. Lenguaje · ¿Tiene dificultad para conversar, entender bromas o relacionarse?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-13",
+     "texto": "D. Voz · ¿Tiene la voz ronca, se queda afónico o se cansa al hablar?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-14",
+     "texto": "D. Voz · ¿La voz no ha cambiado como se esperaba en la pubertad o es muy aguda/quebrada?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-15",
+     "texto": "E. Deglución · ¿Tose o se atora al comer o beber?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-16",
+     "texto": "E. Deglución · ¿Come muy lento, evita texturas o alimentos, o tiene poca variedad?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-17",
+     "texto": "E. Deglución · ¿Tiene una condición neurológica que afecte la alimentación?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-18",
+     "texto": "E. Deglución · ¿Ha perdido peso o tiene preocupación marcada por la comida o el cuerpo?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-19",
+     "texto": "E. Deglución · Presenta selectividad alimentaria (preferencia por ciertos alimentos, dificultad con las texturas)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-20",
+     "texto": "F. Motricidad orofacial · ¿Respira habitualmente por la boca en lugar de por la nariz?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-21",
+     "texto": "F. Motricidad orofacial · ¿Mantiene los labios entreabiertos o separados en reposo?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-22",
+     "texto": "F. Motricidad orofacial · ¿Presenta sialorrea?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-23",
+     "texto": "F. Motricidad orofacial · ¿Tiene hábitos como chuparse el dedo, morderse las uñas u otros objetos?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-24",
+     "texto": "F. Motricidad orofacial · ¿Presenta dificultad para masticar, soplar, silbar o realizar movimientos con la lengua y los labios?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-25",
+     "texto": "F. Motricidad orofacial · ¿Ha sido evaluado por algún problema de mordida, maloclusión o alteración en el desarrollo de los maxilares?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-26",
+     "texto": "F. Motricidad orofacial · ¿Presenta frenillo lingual corto (anquiloglosia) diagnosticado o sospechado?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-27",
+     "texto": "F. Motricidad orofacial · En caso de una respuesta afirmativa en el ítem anterior, ¿le han realizado una frenectomía?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-11-28",
+     "texto": "F. Motricidad orofacial · ¿Tiene tratamiento de ortodoncia, ortopedia, maxilofacial?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle (inicio, duración, frecuencia)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-12",
+   "titulo": "Módulo A. Audición y habilitación auditiva / terapia auditivo-verbal",
+   "ayuda": "Fundamentación: ASHA Practice Portal: Hearing Loss (Children) y (Central) Auditory Processing Disorder; ASHA (2005); CIF b230, d115, d820; CIE-11 AB50–AB57.",
+   "preguntas": [
+    {
+     "id": "GNA-12-01",
+     "texto": "Estado del módulo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Completado",
+        "No aplica (tamizaje negativo)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-12-02",
+     "texto": "Estudios audiológicos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "tabla",
+       "columnas": [
+        "Estudio",
+        "Fecha",
+        "OD",
+        "OI",
+        "Centro"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Audiometría tonal, logoaudiometría, timpanometría, PEATC / otros"
+      }
+     ]
+    },
+    {
+     "id": "GNA-12-03",
+     "texto": "Se distrae o se cansa más al final de la jornada escolar",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-12-04",
+     "texto": "Dificultad para seguir instrucciones orales en clase",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-12-05",
+     "texto": "Dificultad en el teléfono, en videollamadas o en clases virtuales",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-12-06",
+     "texto": "Acúfenos o molestia a los sonidos fuertes",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-12-07",
+     "texto": "Exposición a ruido recreativo sin protección",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-12-08",
+     "texto": "Dispositivos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "tabla",
+       "columnas": [
+        "Dispositivo",
+        "Oído",
+        "Edad de adaptación / activación",
+        "Horas de uso/día",
+        "Uso en el aula / FM"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Audífono, implante coclear, sistema remoto (FM / RM)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-12-09",
+     "texto": "Desempeño auditivo - categoría de percepción del habla",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Detección",
+        "Discriminación",
+        "Identificación",
+        "Comprensión"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-12-10",
+     "texto": "Tiempo en TAV / terapia auditiva",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "text"
+      }
+     ]
+    },
+    {
+     "id": "GNA-12-11",
+     "texto": "Comprensión telefónica / en ruido",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-12-12",
+     "texto": "Autogestión: pide repetición, se ubica bien, informa fallas del equipo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-12-13",
+     "texto": "La familia sigue participando en metas auditivas en casa",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-12-14",
+     "texto": "Usa Lengua de Señas Ecuatoriana o subtítulos como apoyo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-12-15",
+     "texto": "Desea / necesita transición a servicios de adultos (≥ 16 años)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-13",
+   "titulo": "Módulo B. Habla (articulación, fluidez, ritmo)",
+   "ayuda": "Fundamentación: ASHA Practice Portal: Speech Sound Disorders y Fluency Disorders; CIF b320, b330, d330, d720; CIE-11 6A01.0, 6A01.1.",
+   "preguntas": [
+    {
+     "id": "GNA-13-01",
+     "texto": "Estado del módulo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Completado",
+        "No aplica (tamizaje negativo)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-13-02",
+     "texto": "Sonidos alterados",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-13-03",
+     "texto": "Inteligibilidad autopercibida (0–10)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "number"
+      }
+     ]
+    },
+    {
+     "id": "GNA-13-04",
+     "texto": "Tratamientos previos",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-13-05",
+     "texto": "Ortodoncia / hábitos orales / deglución atípica",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-13-06",
+     "texto": "Repeticiones, prolongaciones o bloqueos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-13-07",
+     "texto": "Conductas asociadas (tensión, parpadeo, movimientos)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-13-08",
+     "texto": "Evita palabras, situaciones (exposiciones, teléfono) o personas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-13-09",
+     "texto": "Ansiedad o pensamientos negativos antes de hablar",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-13-10",
+     "texto": "Velocidad muy rápida, omite sílabas, el mensaje es difícil de seguir",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-13-11",
+     "texto": "Voz nasal o escape de aire nasal (antecedente de fisura)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-14",
+   "titulo": "Módulo C. Lenguaje (oral, escrito y académico)",
+   "ayuda": "Fundamentación: Bishop et al. (2017) CATALISE; ASHA Practice Portal: Spoken Language Disorders y Written Language Disorders; CIF b167, d140–d170, d820; CIE-11 6A01.2.",
+   "preguntas": [
+    {
+     "id": "GNA-14-01",
+     "texto": "Estado del módulo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Completado",
+        "No aplica (tamizaje negativo)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-14-02",
+     "texto": "Comprende instrucciones de varios pasos y explicaciones en clase",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-14-03",
+     "texto": "Comprende lo que lee (textos escolares, enunciados de problemas)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-14-04",
+     "texto": "Vocabulario limitado o dificultad para encontrar palabra",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-14-05",
+     "texto": "Errores gramaticales en el habla o la escritura",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-14-06",
+     "texto": "Dificultad para narrar, explicar o argumentar con orden",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-14-07",
+     "texto": "Dificultad con lenguaje figurado, ironía o normas de conversación",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-14-08",
+     "texto": "Lectura lenta o con errores / problemas de ortografía persistentes",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-14-09",
+     "texto": "Dificultades para tomar apuntes o estudiar de forma autónoma",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-14-10",
+     "texto": "Evaluaciones psicopedagógicas previas (resultado)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-14-11",
+     "texto": "Materias más afectadas",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-15",
+   "titulo": "Módulo D. Voz",
+   "ayuda": "Fundamentación: ASHA Practice Portal: Voice Disorders; Stachler et al. (2018); Núñez-Batalla et al. (2007) VHI-10; CIF b310, d330; CIE-11 MA82.",
+   "preguntas": [
+    {
+     "id": "GNA-15-01",
+     "texto": "Estado del módulo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Completado",
+        "No aplica (tamizaje negativo)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-15-02",
+     "texto": "Síntomas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "Ronquera",
+        "Voz soplada",
+        "Afonía intermitente",
+        "Fatiga vocal",
+        "Quiebres de tono",
+        "Voz muy aguda",
+        "Carraspeo",
+        "Dolor al hablar"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-15-03",
+     "texto": "Conducta vocal · Grita en recreo, deportes o casa",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Nunca",
+        "A veces",
+        "Frecuente"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Contexto"
+      }
+     ]
+    },
+    {
+     "id": "GNA-15-04",
+     "texto": "Conducta vocal · Imita voces o ruidos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Nunca",
+        "A veces",
+        "Frecuente"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Contexto"
+      }
+     ]
+    },
+    {
+     "id": "GNA-15-05",
+     "texto": "Conducta vocal · Canta fuera de su registro o sin calentamiento",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Nunca",
+        "A veces",
+        "Frecuente"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Contexto"
+      }
+     ]
+    },
+    {
+     "id": "GNA-15-06",
+     "texto": "Conducta vocal · Habla sobre ruido de fondo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Nunca",
+        "A veces",
+        "Frecuente"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Contexto"
+      }
+     ]
+    },
+    {
+     "id": "GNA-15-07",
+     "texto": "Conducta vocal · Hidratación < 1 litro/día",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Nunca",
+        "A veces",
+        "Frecuente"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Contexto"
+      }
+     ]
+    },
+    {
+     "id": "GNA-15-08",
+     "texto": "Conducta vocal · Carraspeo habitual",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Nunca",
+        "A veces",
+        "Frecuente"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Contexto"
+      }
+     ]
+    },
+    {
+     "id": "GNA-15-09",
+     "texto": "Duración de la disfonía",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "text"
+      }
+     ]
+    },
+    {
+     "id": "GNA-15-10",
+     "texto": "Tratamientos previos (voz)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-15-11",
+     "texto": "Laringoscopia (fecha, hallazgo)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    },
+    {
+     "id": "GNA-15-12",
+     "texto": "¿Qué hace cuando presenta síntomas?",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-16",
+   "titulo": "Módulo E. Deglución y alimentación",
+   "ayuda": "Fundamentación: ASHA Practice Portal: Pediatric Feeding and Swallowing; Goday et al. (2019); Serel Arslan et al. (2018); Belafsky et al. (2008) EAT-10; IDDSI (2019); CIF b510, d550; CIE-11 MD93.",
+   "preguntas": [
+    {
+     "id": "GNA-16-01",
+     "texto": "Estado del módulo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Completado",
+        "No aplica (tamizaje negativo)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-16-02",
+     "texto": "Tos, atoro o voz húmeda al comer/beber",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-16-03",
+     "texto": "Sialorrea, escape de alimento por la boca",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-16-04",
+     "texto": "Mastica con dificultad o evita carnes y sólidos duros",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-16-05",
+     "texto": "Comidas > 30 minutos o fatiga al comer",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-16-06",
+     "texto": "Neumonías o infecciones respiratorias frecuentes",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-16-07",
+     "texto": "Sensación de alimento «atascado» en garganta o pecho",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-16-08",
+     "texto": "Evita comer en la escuela o con otros",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-17",
+   "titulo": "Módulo F. Motricidad orofacial",
+   "preguntas": [
+    {
+     "id": "GNA-17-01",
+     "texto": "Estado del módulo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "opciones": [
+        "Completado",
+        "No aplica (tamizaje negativo)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "GNA-17-02",
+     "texto": "La postura habitual de los labios es abiertos o entreabiertos",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-17-03",
+     "texto": "La postura habitual de la lengua es observable",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-17-04",
+     "texto": "¿Mastica de un solo lado de la boca?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-17-05",
+     "texto": "¿Mastica con la boca abierta o hace ruido al masticar?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-17-06",
+     "texto": "Al tragar saliva o alimentos, ¿realiza movimientos extraños con los labios, la lengua, la cabeza o el cuello?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-17-07",
+     "texto": "Al dormir, ¿mantiene la boca abierta? ¿Ronca, respira muy fuerte o hace pausas en la respiración (apneas)?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-17-08",
+     "texto": "¿Despierta con la boca seca, los labios agrietados o con saliva en la almohada?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-17-09",
+     "texto": "¿Suele quejarse de cansancio o somnolencia durante el día a pesar de haber dormido?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-17-10",
+     "texto": "¿Mantiene los labios entreabiertos o separados en reposo?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-17-11",
+     "texto": "¿Presenta mordida abierta, cruzada, borde a borde u otra alteración de la mordida?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-17-12",
+     "texto": "¿Puede imitar movimientos de lengua y labios (chasquear, vibrar, proyectar) con facilidad?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-17-13",
+     "texto": "¿Presenta lentitud, torpeza o descoordinación en los movimientos de la cara y la boca al hablar o comer?",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Observaciones (inicio, frecuencia, detalle)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-18",
+   "titulo": "Impacto funcional en las actividades de la vida diaria (CIF)",
+   "ayuda": "Pregunte por el desempeño en la vida diaria (qué hace realmente, en su entorno habitual).",
+   "preguntas": [
+    {
+     "id": "GNA-cif-d115",
+     "texto": "Escuchar en clase (d115)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GNA-cif-d140-d145",
+     "texto": "Aprender a leer / escribir (d140–d145)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GNA-cif-d166",
+     "texto": "Leer / escribir (d166 / d170)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GNA-cif-d310",
+     "texto": "Comprender mensajes hablados (d310)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GNA-cif-d330",
+     "texto": "Hablar (exposiciones, participar) (d330)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GNA-cif-d350",
+     "texto": "Conversación (d350)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GNA-cif-d360",
+     "texto": "Uso de dispositivos (teléfono, videollamada) (d360)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GNA-cif-d720",
+     "texto": "Relaciones interpersonales complejas (d720)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GNA-cif-d820",
+     "texto": "Educación escolar / superior (d820 / d830)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GNA-cif-d550",
+     "texto": "Comer (recreo, comedor) (d550)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GNA-cif-d920",
+     "texto": "Recreación y ocio (deporte, música) (d920)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Dificultad (0 ninguna · 1 ligera · 2 moderada · 3 grave · 4 completa · 9 no aplica)",
+       "opciones": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "9"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Ejemplo concreto referido"
+      }
+     ]
+    },
+    {
+     "id": "GNA-18-12",
+     "texto": "Factores ambientales · Familia / cuidadores (e310, e340)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-18-13",
+     "texto": "Factores ambientales · Productos y tecnología (e125, e1150)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-18-14",
+     "texto": "Factores ambientales · Servicios de salud / educación (e580, e585)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-18-15",
+     "texto": "Factores ambientales · Actitudes del entorno (e410–e460)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-18-16",
+     "texto": "Factores ambientales · Ambiente físico / ruido (e250)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Facilitadores (+)"
+      },
+      {
+       "clave": "r02",
+       "tipo": "textarea",
+       "etiqueta": "Barreras (–)"
+      }
+     ]
+    },
+    {
+     "id": "GNA-18-17",
+     "texto": "Lo que refiere el propio niño/adolescente (si su respuesta difiere de la del representante, registre ambas)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-19",
+   "titulo": "Señales de alerta clínicas de este grupo etario",
+   "ayuda": "(U) = urgente.",
+   "preguntas": [
+    {
+     "id": "GNA-19-01",
+     "texto": "Audición: Hipoacusia súbita, vértigo intenso o parálisis facial (U)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "ORL urgente"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GNA-19-02",
+     "texto": "Audición: Pérdida auditiva progresiva o asimétrica",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "ORL / audiología"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GNA-19-03",
+     "texto": "Habla: Tartamudez con evitación severa, aislamiento o ánimo muy bajo",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Psicología"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GNA-19-04",
+     "texto": "Habla: Aparición brusca de disfluencia o disartria (U)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Neurología"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GNA-19-05",
+     "texto": "Lenguaje: Regresión o pérdida de habilidades adquiridas",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Neuropediatría"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GNA-19-06",
+     "texto": "Lenguaje: Dificultades académicas graves sin evaluación psicopedagógica",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "DECE / psicopedagogía"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GNA-19-07",
+     "texto": "Voz: Estridor o disnea (U); disfonía > 4 semanas sin laringoscopia",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "ORL"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GNA-19-08",
+     "texto": "Deglución: Episodios de atragantamiento, neumonías o pérdida de peso",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Pediatría / nutrición"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GNA-19-09",
+     "texto": "Deglución: Restricción alimentaria con preocupación por peso o imagen corporal",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "Salud mental / pediatría"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GNA-19-10",
+     "texto": "General: Acoso escolar, autolesiones referidas, indicios de violencia (activar protocolo)",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "yesno",
+       "etiqueta": "Presente",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "checkbox",
+       "etiqueta": "Acción / derivación",
+       "opciones": [
+        "DECE / psicología / ruta institucional"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-20",
+   "titulo": "Síntesis y plan de evaluación",
+   "ayuda": "Conecta la anamnesis con la evaluación y con el informe: solo las áreas marcadas se evalúan y se reportan. Incluir instrumentos de evaluación perceptual, autopercepción del usuario, instrumental y con baterías de evaluación fonoaudiológica.",
+   "preguntas": [
+    {
+     "id": "GNA-plan-audicion",
+     "texto": "Audición",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GNA-plan-habla",
+     "texto": "Habla",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GNA-plan-lenguaje",
+     "texto": "Lenguaje",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GNA-plan-voz",
+     "texto": "Voz",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GNA-plan-deglucion",
+     "texto": "Deglución",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GNA-plan-motricidad",
+     "texto": "Motricidad orofacial",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "radio",
+       "etiqueta": "Evaluar",
+       "opciones": [
+        "Sí",
+        "No"
+       ]
+      },
+      {
+       "clave": "r02",
+       "tipo": "radio",
+       "etiqueta": "Prioridad",
+       "opciones": [
+        "Alta",
+        "Media",
+        "Baja"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Instrumentos / procedimientos previstos"
+      }
+     ]
+    },
+    {
+     "id": "GNA-derivacion",
+     "texto": "Derivación previa a la evaluación",
+     "partes": [
+      {
+       "clave": "r01",
+       "tipo": "checkbox",
+       "opciones": [
+        "No requiere",
+        "Médico / ORL",
+        "Audiología",
+        "Neurología / pediatría",
+        "Urgencias (señal de alerta)",
+        "Odontología"
+       ]
+      },
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Detalle"
+      }
+     ]
+    },
+    {
+     "id": "GNA-impresion",
+     "texto": "Impresión inicial del entrevistador (conducta comunicativa observada, colaboración, fiabilidad del informante)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "GNA-21",
+   "titulo": "Firmas",
+   "ayuda": "El tutor de la Universidad firmará únicamente cuando esté presente al momento de llenar la ficha.",
+   "preguntas": [
+    {
+     "id": "GNA-21-01",
+     "texto": "Evaluador(a)",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Nombre y fecha"
+      }
+     ]
+    },
+    {
+     "id": "GNA-21-02",
+     "texto": "Tutor(a) del centro / Universidad",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Nombre y fecha"
+      }
+     ]
+    },
+    {
+     "id": "GNA-21-03",
+     "texto": "Paciente / representante",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea",
+       "etiqueta": "Nombre y C.I."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
