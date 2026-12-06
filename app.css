@@ -2,7 +2,7 @@
 :root {
   --fondo: #EEF3FA; --superficie: #FFFFFF; --tinta: #0F1E4A; --tenue: #55617D; --linea: #D7E1EE; --linea-suave: #E7EDF5;
   --acento: #1A5FC4; --acento-fondo: #1A5FC4; --acento-hover: #154EA3; --acento-suave: #E4EEFC; --turquesa: #0A7FA3; --morado: #6D4AC9;
-  --barra: #0B1F55; --barra-tinta: #E4EBFF; --marca-acento: #67E8F9;
+  --barra: #0B1F55; --barra-degradado: linear-gradient(120deg, #0B1F55 0%, #16307A 55%, #3A2A86 100%); --barra-tinta: #E4EBFF; --marca-acento: #67E8F9;
   --ok: #1F7A4D; --ok-suave: #E3F4EA; --peligro: #B3261E; --peligro-suave: #FBE9E7; --alerta: #8A5A00; --alerta-suave: #FFF4D6;
   --sombra: 0 1px 2px rgba(15, 30, 74, .05), 0 10px 28px -12px rgba(15, 30, 74, .2);
   --radio: 12px; --radio-panel: 18px;
@@ -28,7 +28,7 @@ h2 { font-size: 1.15rem; margin: 0 0 12px; outline: none; }
 .intro, .subtitulo { color: var(--tenue); margin: 0 0 16px; }
 .oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-.barra { display: flex; align-items: center; gap: 10px; padding: 10px 14px; margin: 0 -4px; border-radius: var(--radio-panel); background: var(--barra); color: var(--barra-tinta); }
+.barra { display: flex; align-items: center; gap: 10px; padding: 10px 14px; margin: 0 -4px; border-radius: var(--radio-panel); background: var(--barra-degradado); color: var(--barra-tinta); }
 .marca { display: flex; align-items: center; gap: 8px; margin-right: auto; min-width: 0; font-weight: 600; font-size: 1rem; white-space: nowrap; }
 .barra { flex-wrap: nowrap; }
 .barra .boton.texto { padding: 0 6px; }

@@ -1,0 +1,208 @@
+{
+ "formato": 1,
+ "form_id": "EAT10",
+ "form_version": 1,
+ "kind": "test",
+ "titulo": "EAT-10 · Despistaje de la disfagia (Belafsky y col., 2008)",
+ "documento": "EAT-10 (Belafsky PC, Mouadeb DA, Rees CJ, Pryor JC, Postma GN, Allen J, Leonard RJ. Ann Otol Rhinol Laryngol 2008;117(12):919-924; © Nestec 2009), hoja del usuario «1.-eat-10-spanish.pdf»; generado por herramientas/eat.py",
+ "edades": null,
+ "secciones": [
+  {
+   "id": "preguntas",
+   "titulo": "Preguntas",
+   "ayuda": "Responda cada pregunta escribiendo en el recuadro el número de puntos. ¿Hasta qué punto usted percibe los siguientes problemas?",
+   "preguntas": [
+    {
+     "id": "preguntas|items|0",
+     "texto": "1. Mi problema para tragar me ha llevado a perder peso.",
+     "partes": [
+      {
+       "clave": "r",
+       "tipo": "radio",
+       "etiqueta": "Puntos",
+       "opciones": [
+        "0 = ningún problema",
+        "1",
+        "2",
+        "3",
+        "4 = es un problema serio"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "preguntas|items|1",
+     "texto": "2. Mi problema para tragar interfiere con mi capacidad para comer fuera de casa.",
+     "partes": [
+      {
+       "clave": "r",
+       "tipo": "radio",
+       "etiqueta": "Puntos",
+       "opciones": [
+        "0 = ningún problema",
+        "1",
+        "2",
+        "3",
+        "4 = es un problema serio"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "preguntas|items|2",
+     "texto": "3. Tragar líquidos me supone un esfuerzo extra.",
+     "partes": [
+      {
+       "clave": "r",
+       "tipo": "radio",
+       "etiqueta": "Puntos",
+       "opciones": [
+        "0 = ningún problema",
+        "1",
+        "2",
+        "3",
+        "4 = es un problema serio"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "preguntas|items|3",
+     "texto": "4. Tragar sólidos me supone un esfuerzo extra.",
+     "partes": [
+      {
+       "clave": "r",
+       "tipo": "radio",
+       "etiqueta": "Puntos",
+       "opciones": [
+        "0 = ningún problema",
+        "1",
+        "2",
+        "3",
+        "4 = es un problema serio"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "preguntas|items|4",
+     "texto": "5. Tragar pastillas me supone un esfuerzo extra.",
+     "partes": [
+      {
+       "clave": "r",
+       "tipo": "radio",
+       "etiqueta": "Puntos",
+       "opciones": [
+        "0 = ningún problema",
+        "1",
+        "2",
+        "3",
+        "4 = es un problema serio"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "preguntas|items|5",
+     "texto": "6. Tragar es doloroso.",
+     "partes": [
+      {
+       "clave": "r",
+       "tipo": "radio",
+       "etiqueta": "Puntos",
+       "opciones": [
+        "0 = ningún problema",
+        "1",
+        "2",
+        "3",
+        "4 = es un problema serio"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "preguntas|items|6",
+     "texto": "7. El placer de comer se ve afectado por mi problema para tragar.",
+     "partes": [
+      {
+       "clave": "r",
+       "tipo": "radio",
+       "etiqueta": "Puntos",
+       "opciones": [
+        "0 = ningún problema",
+        "1",
+        "2",
+        "3",
+        "4 = es un problema serio"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "preguntas|items|7",
+     "texto": "8. Cuando trago, la comida se pega en mi garganta.",
+     "partes": [
+      {
+       "clave": "r",
+       "tipo": "radio",
+       "etiqueta": "Puntos",
+       "opciones": [
+        "0 = ningún problema",
+        "1",
+        "2",
+        "3",
+        "4 = es un problema serio"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "preguntas|items|8",
+     "texto": "9. Toso cuando como.",
+     "partes": [
+      {
+       "clave": "r",
+       "tipo": "radio",
+       "etiqueta": "Puntos",
+       "opciones": [
+        "0 = ningún problema",
+        "1",
+        "2",
+        "3",
+        "4 = es un problema serio"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "preguntas|items|9",
+     "texto": "10. Tragar es estresante.",
+     "partes": [
+      {
+       "clave": "r",
+       "tipo": "radio",
+       "etiqueta": "Puntos",
+       "opciones": [
+        "0 = ningún problema",
+        "1",
+        "2",
+        "3",
+        "4 = es un problema serio"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "preguntas|observaciones",
+     "texto": "Observaciones",
+     "partes": [
+      {
+       "clave": "texto",
+       "tipo": "textarea"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
